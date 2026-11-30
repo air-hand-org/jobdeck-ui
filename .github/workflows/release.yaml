@@ -9,5 +9,5 @@ permissions: {}
 
 jobs:
   release:
-    uses: air-hand-org/jobdeck-actions/.github/workflows/reusable-release.yaml@5d5ae954d815d44bd28dbebd4c920773aed02c8d # v1.7.4
+    uses: air-hand-org/jobdeck-actions/.github/workflows/reusable-release.yaml@95437c34420b93dc293ac274f933d220029e35c0 # v1.7.5
     secrets: inherit
