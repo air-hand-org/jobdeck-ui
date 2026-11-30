@@ -22,7 +22,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: air-hand-org/jobdeck-actions/actions/setup-tools@5d5ae954d815d44bd28dbebd4c920773aed02c8d # v1.7.4
+      - uses: air-hand-org/jobdeck-actions/actions/setup-tools@95437c34420b93dc293ac274f933d220029e35c0 # v1.7.5
         if: matrix.language == 'csharp'
         env:
           MISE_NO_ENV: '1'
