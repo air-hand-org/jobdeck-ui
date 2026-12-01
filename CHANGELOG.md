@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.7.0...v1.7.1) (2026-12-01)
+
+
+### Bug Fixes
+
+* read the demo link from configuration ([#127](https://github.com/air-hand-org/jobdeck-ui/issues/127)) ([f010067](https://github.com/air-hand-org/jobdeck-ui/commit/f010067711f16cbeae2b26297afc163e5372594d))
+
 ## [1.7.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.6.3...v1.7.0) (2026-12-01)
 
 
