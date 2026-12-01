@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.7.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.6.3...v1.7.0) (2026-12-01)
+
+
+### Features
+
+* explain the demo request destination on the home page ([#124](https://github.com/air-hand-org/jobdeck-ui/issues/124)) ([5fff63b](https://github.com/air-hand-org/jobdeck-ui/commit/5fff63b2c4041e92298724bfc687fca33ea19cdf))
+
 ## [1.6.3](https://github.com/air-hand-org/jobdeck-ui/compare/v1.6.2...v1.6.3) (2026-11-25)
 
 
