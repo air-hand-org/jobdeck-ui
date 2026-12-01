@@ -1,4 +1,5 @@
 ﻿@page "/"
+@inject ui.Bff.Components.DemoLink Demo
 
 <PageTitle>Jobdeck</PageTitle>
 
@@ -7,7 +8,7 @@
 <h2>HTTP request demo</h2>
 
 <p>Jobdeck can send HTTP requests only to the demo app.</p>
-<p>Open <a href="https://demo.jobdeck.app.air-hand.com/">https://demo.jobdeck.app.air-hand.com/</a> to see the supported routes.</p>
+<p>Demo URL for job definitions: <a href="@Demo.Url">@Demo.Url</a></p>
 
 <p>Jobdeck components and their source repositories.</p>
 

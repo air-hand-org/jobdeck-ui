@@ -27,6 +27,7 @@ using ui.Bff.Telemetry;
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
+builder.Services.AddSingleton(new DemoLink(builder.Configuration["DEMO_URL"]));
 builder.Services.AddSingleton<TimeProvider>(TimeProvider.System);
 builder.Services.AddRazorComponents()
   .AddInteractiveWebAssemblyComponents()
