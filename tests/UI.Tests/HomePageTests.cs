@@ -9,12 +9,17 @@ namespace UI.Tests;
 
 public sealed class HomePageTests
 {
-    [Fact]
-    public async Task HomeShowsDemoDestinationAndRestriction()
+    [Theory]
+    [InlineData("https://localhost:8080/")]
+    [InlineData("https://demo.example.com/")]
+    [InlineData(null)]
+    [InlineData("javascript:alert(1)")]
+    public async Task HomeShowsOnlyConfiguredHttpDemoDestination(string? demoUrl)
     {
         var cancellationToken = TestContext.Current.CancellationToken;
         var builder = WebApplication.CreateBuilder();
         builder.WebHost.UseTestServer();
+        builder.Configuration["DEMO_URL"] = demoUrl;
         builder.Services.AddRazorComponents().AddInteractiveWebAssemblyComponents();
         builder.Services.AddAuthorization();
         builder.Services.AddCascadingAuthenticationState();
@@ -29,6 +34,13 @@ public sealed class HomePageTests
         var html = await client.GetStringAsync("/", cancellationToken);
 
         Assert.Contains("Jobdeck can send HTTP requests only to the demo app.", html);
-        Assert.Contains("href=\"https://demo.jobdeck.app.air-hand.com/\">https://demo.jobdeck.app.air-hand.com/</a>", html);
+        if (demoUrl is null || demoUrl.StartsWith("javascript:", StringComparison.Ordinal))
+        {
+            Assert.DoesNotContain("to see the supported routes", html);
+        }
+        else
+        {
+            Assert.Contains($"href=\"{demoUrl}\">{demoUrl}</a>", html);
+        }
     }
 }
