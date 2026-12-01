@@ -1,5 +1,5 @@
 ﻿@page "/"
-@inject Microsoft.Extensions.Configuration.IConfiguration Configuration
+@inject ui.Bff.Components.DemoLink Demo
 
 <PageTitle>Jobdeck</PageTitle>
 
@@ -8,11 +8,7 @@
 <h2>HTTP request demo</h2>
 
 <p>Jobdeck can send HTTP requests only to the demo app.</p>
-@if (Uri.TryCreate(Configuration["DEMO_URL"], UriKind.Absolute, out var demoUrl)
-    && (demoUrl.Scheme == Uri.UriSchemeHttp || demoUrl.Scheme == Uri.UriSchemeHttps))
-{
-    <p>Open <a href="@demoUrl.AbsoluteUri">@demoUrl.AbsoluteUri</a> to see the supported routes.</p>
-}
+<p>Open <a href="@Demo.Url">@Demo.Url</a> to see the supported routes.</p>
 
 <p>Jobdeck components and their source repositories.</p>
 
