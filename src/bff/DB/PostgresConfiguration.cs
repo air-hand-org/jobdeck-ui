@@ -1,10 +1,17 @@
 using Npgsql;
+using Microsoft.EntityFrameworkCore;
 using Npgsql.EntityFrameworkCore.PostgreSQL.Infrastructure;
 
 namespace ui.Bff.DB;
 
 public sealed class PostgresConfiguration
 {
+    public static void ConfigureRuntime(DbContextOptionsBuilder options, IConfiguration configuration)
+    {
+        options.UseNpgsql(GetRuntimeConnectionString(configuration), ConfigureMigrations);
+        options.UseOpenIddict();
+    }
+
     internal static string GetRuntimeConnectionString(IConfiguration configuration) =>
         new NpgsqlConnectionStringBuilder(GetConnectionString(configuration))
         {

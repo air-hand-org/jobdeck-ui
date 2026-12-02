@@ -16,6 +16,19 @@ jobs:
       contents: read
       packages: read
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:18.4
+        env:
+          POSTGRES_HOST_AUTH_METHOD: trust
+          POSTGRES_DB: ui_test
+        ports:
+          - 5432/tcp
+        options: >-
+          --health-cmd "pg_isready -h 127.0.0.1 -U postgres -d ui_test"
+          --health-interval 1s
+          --health-timeout 5s
+          --health-retries 60
     env:
       NuGetPackageSourceCredentials_github: "Username=${{ github.actor }};Password=${{ secrets.GITHUB_TOKEN }}"
     steps:
@@ -36,6 +49,8 @@ jobs:
         run: make lint
       - name: test
         run: make test
+        env:
+          UI_TEST_POSTGRES: Host=127.0.0.1;Port=${{ job.services.postgres.ports[5432] }};Database=ui_test;Username=postgres
       - name: verify published browser boundary
         run: |
           dotnet publish src/bff/ui.csproj --no-restore --configuration Release --output "$RUNNER_TEMP/ui-publish"
