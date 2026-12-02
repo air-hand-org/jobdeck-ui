@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.7.1...v1.8.0) (2026-12-02)
+
+
+### Features
+
+* move UI tables to a dedicated PostgreSQL schema ([bf9fc48](https://github.com/air-hand-org/jobdeck-ui/commit/bf9fc48403640bb6b212a0b18cc19056bfbe2c2c))
+
 ## [1.7.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.7.0...v1.7.1) (2026-12-01)
 
 
