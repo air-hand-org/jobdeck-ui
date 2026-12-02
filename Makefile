@@ -22,4 +22,4 @@ check-clean:
 
 .PHONY: test
 test:
-	+bash scripts/with-test-postgres.sh $(MAKE) cs-test
+	bash scripts/with-test-postgres.sh $(MAKE) cs-test
