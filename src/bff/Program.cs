@@ -130,7 +130,9 @@ builder.Services.AddGrpcClient<Health.HealthClient>(
 
 builder.Services.AddPooledDbContextFactory<ApplicationDbContext>(options =>
 {
-    options.UseNpgsql(PostgresConfiguration.GetConnectionString(builder.Configuration));
+    options.UseNpgsql(
+        PostgresConfiguration.GetConnectionString(builder.Configuration),
+        PostgresConfiguration.ConfigureMigrations);
 
     options.UseOpenIddict();
 });
