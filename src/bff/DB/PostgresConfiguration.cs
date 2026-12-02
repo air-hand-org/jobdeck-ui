@@ -5,6 +5,12 @@ namespace ui.Bff.DB;
 
 public sealed class PostgresConfiguration
 {
+    internal static string GetRuntimeConnectionString(IConfiguration configuration) =>
+        new NpgsqlConnectionStringBuilder(GetConnectionString(configuration))
+        {
+            SearchPath = "ui",
+        }.ConnectionString;
+
     internal static void ConfigureMigrations(NpgsqlDbContextOptionsBuilder options) =>
         options.MigrationsHistoryTable("__EFMigrationsHistory", "public");
 
