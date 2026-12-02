@@ -21,4 +21,5 @@ check-clean:
 	@test -z "$$(git status --porcelain)"
 
 .PHONY: test
-test: cs-test
+test:
+	bash scripts/with-test-postgres.sh $(MAKE) cs-test

@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:18.4
+    environment:
+      POSTGRES_HOST_AUTH_METHOD: trust
+      POSTGRES_DB: ui_test
+    ports:
+      - "127.0.0.1::5432"
+    healthcheck:
+      test: [CMD, pg_isready, -h, 127.0.0.1, -U, postgres, -d, ui_test]
+      interval: 1s
+      timeout: 5s
+      retries: 60
