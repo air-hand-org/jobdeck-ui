@@ -35,13 +35,14 @@ check_equal() {
 }
 
 "${compose[@]}" up --detach --wait --wait-timeout 90 postgres
-check_equal "$(sql "SELECT count(*) FROM information_schema.tables WHERE table_schema = 'public'")" 0 'database must start empty'
+check_equal "$(sql "SELECT count(*) FROM information_schema.tables WHERE table_schema IN ('public', 'ui')")" 0 'database must start empty'
 
 echo "Testing production migrator $1: $MIGRATOR_IMAGE"
 echo 'Applying image to empty database'
 migrate
-expected_tables=$(printf '%s\n' DataProtectionKeys OpenIddictApplications OpenIddictAuthorizations OpenIddictScopes OpenIddictTokens Profiles Sessions __EFMigrationsHistory)
-check_equal "$(sql "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public' ORDER BY table_name")" "$expected_tables" 'expected application tables and EF history'
+expected_tables=$(printf '%s\n' DataProtectionKeys OpenIddictApplications OpenIddictAuthorizations OpenIddictScopes OpenIddictTokens Profiles Sessions)
+check_equal "$(sql "SELECT table_name FROM information_schema.tables WHERE table_schema = 'ui' ORDER BY table_name")" "$expected_tables" 'expected application tables in ui'
+check_equal "$(sql "SELECT table_name FROM information_schema.tables WHERE table_schema = 'public' ORDER BY table_name")" '__EFMigrationsHistory' 'only EF history belongs in public'
 expected_migrations=$(
   for file in src/bff/Migrations/*.cs; do
     case "$file" in *.Designer.cs|*ModelSnapshot.cs) continue ;; esac
@@ -49,7 +50,7 @@ expected_migrations=$(
     printf '%s\n' "${file%.cs}"
   done | LC_ALL=C sort
 )
-history_query='SELECT "MigrationId" FROM "__EFMigrationsHistory" ORDER BY "MigrationId"'
+history_query='SELECT "MigrationId" FROM public."__EFMigrationsHistory" ORDER BY "MigrationId"'
 history=$(sql "$history_query")
 check_equal "$history" "$expected_migrations" 'history must contain every checked-in migration'
 

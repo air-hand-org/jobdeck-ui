@@ -15,6 +15,7 @@ public sealed class ApplicationDbContext(
     protected override void OnModelCreating(ModelBuilder builder)
     {
         base.OnModelCreating(builder);
+        builder.HasDefaultSchema("ui");
 
         builder.Entity<PostgresUISession>(entity =>
         {

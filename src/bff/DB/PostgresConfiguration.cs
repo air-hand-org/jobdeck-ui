@@ -1,9 +1,13 @@
 using Npgsql;
+using Npgsql.EntityFrameworkCore.PostgreSQL.Infrastructure;
 
 namespace ui.Bff.DB;
 
 public sealed class PostgresConfiguration
 {
+    internal static void ConfigureMigrations(NpgsqlDbContextOptionsBuilder options) =>
+        options.MigrationsHistoryTable("__EFMigrationsHistory", "public");
+
     public static string GetConnectionString(IConfiguration configuration)
     {
         var connectionString = configuration.GetConnectionString("Postgres");

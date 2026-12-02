@@ -17,7 +17,7 @@ public sealed class ApplicationDbContextFactory
             ? PostgresConfiguration.GetConnectionString(configuration)
             : "Host=localhost;Database=dummy;Username=dummy";
 
-        options.UseNpgsql(connectionString);
+        options.UseNpgsql(connectionString, PostgresConfiguration.ConfigureMigrations);
         options.UseOpenIddict();
 
         return new ApplicationDbContext(options.Options);
