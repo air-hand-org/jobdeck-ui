@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.8.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.8.0...v1.8.1) (2026-12-02)
+
+
+### Bug Fixes
+
+* use the ui schema for runtime PostgreSQL connections ([#132](https://github.com/air-hand-org/jobdeck-ui/issues/132)) ([b084b1b](https://github.com/air-hand-org/jobdeck-ui/commit/b084b1bf2a8f94ba165f8dc089ee379ccb930f24))
+
 ## [1.8.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.7.1...v1.8.0) (2026-12-02)
 
 
