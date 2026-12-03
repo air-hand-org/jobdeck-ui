@@ -3479,10 +3479,10 @@
   },
   {
     "id": "OpenIddict.Abstractions",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.abstractions/7.9.0/openiddict.abstractions.7.9.0.nupkg",
-    "nupkgSha256": "d25d57a7987ce36b4b9a619e89590ae6c172c47a3c4bf0f4c089b2417c175fc1",
+    "packagePath": "openiddict.abstractions/7.10.0/openiddict.abstractions.7.10.0.nupkg",
+    "nupkgSha256": "15914c835f4b9db2f5e2a411c939841c8d19175b7fcc75b7b339b4cd4fcb9b98",
     "nuspecPath": "OpenIddict.Abstractions.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3490,15 +3490,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3507,23 +3507,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3533,10 +3533,10 @@
   },
   {
     "id": "OpenIddict.AspNetCore",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.aspnetcore/7.9.0/openiddict.aspnetcore.7.9.0.nupkg",
-    "nupkgSha256": "1001dce4a17f4f8fa344233ac2800c9d310c6b4933a5af234f6a3796cafd9125",
+    "packagePath": "openiddict.aspnetcore/7.10.0/openiddict.aspnetcore.7.10.0.nupkg",
+    "nupkgSha256": "8f71dfe32e169cdfbb2bbfe1271db627bddee537ee09cd89b7ede6ebca699476",
     "nuspecPath": "OpenIddict.AspNetCore.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3544,15 +3544,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3561,23 +3561,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3587,10 +3587,10 @@
   },
   {
     "id": "OpenIddict.Client.AspNetCore",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.client.aspnetcore/7.9.0/openiddict.client.aspnetcore.7.9.0.nupkg",
-    "nupkgSha256": "8a81eb066e6c9c2af5e10b01f5f9627d500d3d971ac45769a072c176bf2ef6da",
+    "packagePath": "openiddict.client.aspnetcore/7.10.0/openiddict.client.aspnetcore.7.10.0.nupkg",
+    "nupkgSha256": "3d9ff14a55bbe85349881c8e48632c9a2e278dc2dc4661ca83bc51e1133bc32c",
     "nuspecPath": "OpenIddict.Client.AspNetCore.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3598,15 +3598,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3615,23 +3615,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3641,10 +3641,10 @@
   },
   {
     "id": "OpenIddict.Client.DataProtection",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.client.dataprotection/7.9.0/openiddict.client.dataprotection.7.9.0.nupkg",
-    "nupkgSha256": "22816ca1cfcd9e392dcc2d8e7590fbde872f0087c10c77b7ec0440c37b69bdf9",
+    "packagePath": "openiddict.client.dataprotection/7.10.0/openiddict.client.dataprotection.7.10.0.nupkg",
+    "nupkgSha256": "603d81547a5a425a3990b3bc1dfc62e0f0a8046aca50191c521960c45e3cf7e1",
     "nuspecPath": "OpenIddict.Client.DataProtection.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3652,15 +3652,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3669,23 +3669,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3695,10 +3695,10 @@
   },
   {
     "id": "OpenIddict.Client.SystemIntegration",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.client.systemintegration/7.9.0/openiddict.client.systemintegration.7.9.0.nupkg",
-    "nupkgSha256": "62f6879c2a70ffffe0b8553d3acc650bacc6884c87039365b6e4170c41d0b96c",
+    "packagePath": "openiddict.client.systemintegration/7.10.0/openiddict.client.systemintegration.7.10.0.nupkg",
+    "nupkgSha256": "35209f908da55b49569213f14c844aaf23752fedfb580ace16fe47dce42ce9b0",
     "nuspecPath": "OpenIddict.Client.SystemIntegration.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3706,15 +3706,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3723,23 +3723,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3749,10 +3749,10 @@
   },
   {
     "id": "OpenIddict.Client.SystemNetHttp",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.client.systemnethttp/7.9.0/openiddict.client.systemnethttp.7.9.0.nupkg",
-    "nupkgSha256": "5968de2edc8eb095df9a8d1b71b65c22ca17a613ec204a255b30f7950daf2fbb",
+    "packagePath": "openiddict.client.systemnethttp/7.10.0/openiddict.client.systemnethttp.7.10.0.nupkg",
+    "nupkgSha256": "9227461ab262794d71fe0839b104ce003ce3ade8512e3bee233e2122bb9fa2ed",
     "nuspecPath": "OpenIddict.Client.SystemNetHttp.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3760,15 +3760,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3777,23 +3777,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3803,10 +3803,10 @@
   },
   {
     "id": "OpenIddict.Client.WebIntegration",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.client.webintegration/7.9.0/openiddict.client.webintegration.7.9.0.nupkg",
-    "nupkgSha256": "f24e66aa7881d77b4540a7e14b53054e34434dcc370fbc9d740db7f10b2854dd",
+    "packagePath": "openiddict.client.webintegration/7.10.0/openiddict.client.webintegration.7.10.0.nupkg",
+    "nupkgSha256": "043168c5fb20d716ac3bc515d6e2374be1ad3bad34283ea29d4224b7d68510fc",
     "nuspecPath": "OpenIddict.Client.WebIntegration.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3814,15 +3814,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3831,23 +3831,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3857,10 +3857,10 @@
   },
   {
     "id": "OpenIddict.Client",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.client/7.9.0/openiddict.client.7.9.0.nupkg",
-    "nupkgSha256": "bbe676118da84cad10ee1cbfc09a3d49cf275d1007357e6c6bc8b6f813bd307a",
+    "packagePath": "openiddict.client/7.10.0/openiddict.client.7.10.0.nupkg",
+    "nupkgSha256": "a3fc92422ba64ee3756d768e30bf7ec61b8da2b807c857762340455c89eb1349",
     "nuspecPath": "OpenIddict.Client.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3868,15 +3868,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3885,23 +3885,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3911,10 +3911,10 @@
   },
   {
     "id": "OpenIddict.Core",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.core/7.9.0/openiddict.core.7.9.0.nupkg",
-    "nupkgSha256": "388f914540a2629ddddf547c04b685c38872f29f2e248b397573b1b2df590568",
+    "packagePath": "openiddict.core/7.10.0/openiddict.core.7.10.0.nupkg",
+    "nupkgSha256": "3bf0777522c5821288b13291d9244114fb64fb2b4ec41a100ac64552f6019190",
     "nuspecPath": "OpenIddict.Core.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3922,15 +3922,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3939,23 +3939,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -3965,10 +3965,10 @@
   },
   {
     "id": "OpenIddict.EntityFrameworkCore.Models",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.entityframeworkcore.models/7.9.0/openiddict.entityframeworkcore.models.7.9.0.nupkg",
-    "nupkgSha256": "81cb636ee1a99673945a491b459b0b833fff86137906b81112c92d3130e3c025",
+    "packagePath": "openiddict.entityframeworkcore.models/7.10.0/openiddict.entityframeworkcore.models.7.10.0.nupkg",
+    "nupkgSha256": "a37147c3336c7537a1fb47c219a01962a567dbc6b816319a48bc7b43832b85bd",
     "nuspecPath": "OpenIddict.EntityFrameworkCore.Models.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -3976,15 +3976,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -3993,23 +3993,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4019,10 +4019,10 @@
   },
   {
     "id": "OpenIddict.EntityFrameworkCore",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.entityframeworkcore/7.9.0/openiddict.entityframeworkcore.7.9.0.nupkg",
-    "nupkgSha256": "2d12927960d4d0e518d602a629f35e51f0bd73ef9eca044e927d0bfe52a18897",
+    "packagePath": "openiddict.entityframeworkcore/7.10.0/openiddict.entityframeworkcore.7.10.0.nupkg",
+    "nupkgSha256": "5e2af64bb2156d4693e5a1aa89fd09bd75e5dd305c97ae65651018be8c09aca0",
     "nuspecPath": "OpenIddict.EntityFrameworkCore.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4030,15 +4030,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4047,23 +4047,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4073,10 +4073,10 @@
   },
   {
     "id": "OpenIddict.Quartz",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.quartz/7.9.0/openiddict.quartz.7.9.0.nupkg",
-    "nupkgSha256": "02e784a591cc7611d9189478b1adb7a2afd35432f0a91836f9e28b6db517cb84",
+    "packagePath": "openiddict.quartz/7.10.0/openiddict.quartz.7.10.0.nupkg",
+    "nupkgSha256": "7a0ca0fd122599b29d5f1f3d596aad074822e84794ef2cdea789b0213559fa19",
     "nuspecPath": "OpenIddict.Quartz.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4084,15 +4084,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4101,23 +4101,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4127,10 +4127,10 @@
   },
   {
     "id": "OpenIddict.Server.AspNetCore",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.server.aspnetcore/7.9.0/openiddict.server.aspnetcore.7.9.0.nupkg",
-    "nupkgSha256": "9dfdee9194f9a2c8e3467851d597e26b3bf38a3c17d199369eaa0000cd5e2b63",
+    "packagePath": "openiddict.server.aspnetcore/7.10.0/openiddict.server.aspnetcore.7.10.0.nupkg",
+    "nupkgSha256": "39afbafb8fa2669d854be7b7f1fbfe9056bb2bfbf70aedd333f9b9a7a0e3c274",
     "nuspecPath": "OpenIddict.Server.AspNetCore.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4138,15 +4138,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4155,23 +4155,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4181,10 +4181,10 @@
   },
   {
     "id": "OpenIddict.Server.DataProtection",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.server.dataprotection/7.9.0/openiddict.server.dataprotection.7.9.0.nupkg",
-    "nupkgSha256": "1510a8db59729dd1583e9df4fd5565e5e3219c60c2219eaf3f0c4b7028bad7dc",
+    "packagePath": "openiddict.server.dataprotection/7.10.0/openiddict.server.dataprotection.7.10.0.nupkg",
+    "nupkgSha256": "84794ef070a050894acfd4f6f94f6b3372fa2cab95fe00a34112c8ac210e9b77",
     "nuspecPath": "OpenIddict.Server.DataProtection.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4192,15 +4192,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4209,23 +4209,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4235,10 +4235,10 @@
   },
   {
     "id": "OpenIddict.Server",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.server/7.9.0/openiddict.server.7.9.0.nupkg",
-    "nupkgSha256": "288647dea4530a377f73cd0b878dfc2e3b28654a4b626369af1bdd2412a90988",
+    "packagePath": "openiddict.server/7.10.0/openiddict.server.7.10.0.nupkg",
+    "nupkgSha256": "33fff387f5adde879cd1644d21c2fd7ce3cf0c5dfaae9e939a130cbb0831a603",
     "nuspecPath": "OpenIddict.Server.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4246,15 +4246,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4263,23 +4263,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4289,10 +4289,10 @@
   },
   {
     "id": "OpenIddict.Validation.AspNetCore",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.validation.aspnetcore/7.9.0/openiddict.validation.aspnetcore.7.9.0.nupkg",
-    "nupkgSha256": "676cfdfb5c0ccfe60bd874af2518102c970344210d796ce7d0118d4e40b232d0",
+    "packagePath": "openiddict.validation.aspnetcore/7.10.0/openiddict.validation.aspnetcore.7.10.0.nupkg",
+    "nupkgSha256": "8c72e572cb33b018778d278c0799db6d31560b7c60e25df1dc8d415c137c3177",
     "nuspecPath": "OpenIddict.Validation.AspNetCore.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4300,15 +4300,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4317,23 +4317,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4343,10 +4343,10 @@
   },
   {
     "id": "OpenIddict.Validation.DataProtection",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.validation.dataprotection/7.9.0/openiddict.validation.dataprotection.7.9.0.nupkg",
-    "nupkgSha256": "169eba07048409d464b06fbb1937da34563b9ddd8bc7f365218f537fbc8602f0",
+    "packagePath": "openiddict.validation.dataprotection/7.10.0/openiddict.validation.dataprotection.7.10.0.nupkg",
+    "nupkgSha256": "570caf94776daceec911516d0c933959aaff79d6d123a92fa4f0168b1119208d",
     "nuspecPath": "OpenIddict.Validation.DataProtection.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4354,15 +4354,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4371,23 +4371,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4397,10 +4397,10 @@
   },
   {
     "id": "OpenIddict.Validation.ServerIntegration",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.validation.serverintegration/7.9.0/openiddict.validation.serverintegration.7.9.0.nupkg",
-    "nupkgSha256": "8bc13e557f75f6f6e26a0b9fd0b37c6a3e48f55b9bd55d46b3e57bdf1b02e91f",
+    "packagePath": "openiddict.validation.serverintegration/7.10.0/openiddict.validation.serverintegration.7.10.0.nupkg",
+    "nupkgSha256": "4ede9fb1118f27f1f27456c2cbbe76df973364aa5dfd19c0893c0212c856506a",
     "nuspecPath": "OpenIddict.Validation.ServerIntegration.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4408,15 +4408,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4425,23 +4425,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4451,10 +4451,10 @@
   },
   {
     "id": "OpenIddict.Validation.SystemNetHttp",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.validation.systemnethttp/7.9.0/openiddict.validation.systemnethttp.7.9.0.nupkg",
-    "nupkgSha256": "dd4894f65277fb715d861ed5b6efdbd122924ac5bf622853fb8d2463db223090",
+    "packagePath": "openiddict.validation.systemnethttp/7.10.0/openiddict.validation.systemnethttp.7.10.0.nupkg",
+    "nupkgSha256": "435cd959b1457757cd9fb7e5d7cbc46b376346002d23b5cfcdd38487ac6d259d",
     "nuspecPath": "OpenIddict.Validation.SystemNetHttp.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4462,15 +4462,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4479,23 +4479,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4505,10 +4505,10 @@
   },
   {
     "id": "OpenIddict.Validation",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict.validation/7.9.0/openiddict.validation.7.9.0.nupkg",
-    "nupkgSha256": "d1334aadbfa3facc4b0c9d166f83e9d6621c468e601242328fb107220ba8888d",
+    "packagePath": "openiddict.validation/7.10.0/openiddict.validation.7.10.0.nupkg",
+    "nupkgSha256": "46b40464c11cf184a3ed8bc8ab285db81a9ed2dad6ea3b806685dc7b36c150ef",
     "nuspecPath": "OpenIddict.Validation.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4516,15 +4516,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4533,23 +4533,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -4559,10 +4559,10 @@
   },
   {
     "id": "OpenIddict",
-    "version": "7.9.0",
+    "version": "7.10.0",
     "source": "restored-nupkg",
-    "packagePath": "openiddict/7.9.0/openiddict.7.9.0.nupkg",
-    "nupkgSha256": "7f93d7a814d71e0fc2cd84968b33811f89676a0145bc648ffacba09a4a93edfa",
+    "packagePath": "openiddict/7.10.0/openiddict.7.10.0.nupkg",
+    "nupkgSha256": "66910043c224b5d10c99fc6b6c653ba9e10f26b8a6d61434d2cd60ce16f62123",
     "nuspecPath": "OpenIddict.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4570,15 +4570,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/openiddict/openiddict-core.git",
-      "commit": "31893c74ca8d216a380de954171a3795f955dc96"
+      "commit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "31893c74ca8d216a380de954171a3795f955dc96",
+      "nuspecCommit": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "tag": null,
-      "resolvedSha": "31893c74ca8d216a380de954171a3795f955dc96",
+      "resolvedSha": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -4587,23 +4587,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "path": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
         "bytes": 11358
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/openiddict/openiddict-core/git/trees/31893c74ca8d216a380de954171a3795f955dc96",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "apiPath": "repos/openiddict/openiddict-core/git/trees/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/31893c74ca8d216a380de954171a3795f955dc96/LICENSE.md",
-        "revision": "31893c74ca8d216a380de954171a3795f955dc96",
+        "url": "https://raw.githubusercontent.com/openiddict/openiddict-core/a8d7fdb544a1c50e6bdcea3e42e5d424d50af434/LICENSE.md",
+        "revision": "a8d7fdb544a1c50e6bdcea3e42e5d424d50af434",
         "httpStatus": 200,
         "status": "collected"
       }
