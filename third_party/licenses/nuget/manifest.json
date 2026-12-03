@@ -5210,10 +5210,10 @@
   },
   {
     "id": "Quartz",
-    "version": "4.8.1",
+    "version": "4.9.0",
     "source": "restored-nupkg",
-    "packagePath": "quartz/4.8.1/quartz.4.8.1.nupkg",
-    "nupkgSha256": "7a28a69a498819144635371ac3414a0e8e11bd4cb981fb7d31f718091247d226",
+    "packagePath": "quartz/4.9.0/quartz.4.9.0.nupkg",
+    "nupkgSha256": "a2c008f753f8d419f96f1a35b2287960bac7a2edb68a1fdea912791840284c29",
     "nuspecPath": "Quartz.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -5221,15 +5221,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/quartznet/quartznet",
-      "commit": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f"
+      "commit": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f",
+      "nuspecCommit": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510",
       "tag": null,
-      "resolvedSha": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f",
+      "resolvedSha": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -5238,23 +5238,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f/license.txt",
-        "url": "https://raw.githubusercontent.com/quartznet/quartznet/10bf35e7409cab54bdcad05a8cf7732d47e5ab5f/license.txt",
-        "revision": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f",
+        "path": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510/license.txt",
+        "url": "https://raw.githubusercontent.com/quartznet/quartznet/0ee95b0e8ddd9cd1edd9c0894994f92f826ab510/license.txt",
+        "revision": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510",
         "sha256": "00e9a450180b721349dc5519f3ed9e98e4f1d38e5d212ca9f9fcb1ec1103b0bf",
         "bytes": 11341
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/quartznet/quartznet/git/trees/10bf35e7409cab54bdcad05a8cf7732d47e5ab5f",
-        "revision": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f",
+        "apiPath": "repos/quartznet/quartznet/git/trees/0ee95b0e8ddd9cd1edd9c0894994f92f826ab510",
+        "revision": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/quartznet/quartznet/10bf35e7409cab54bdcad05a8cf7732d47e5ab5f/license.txt",
-        "revision": "10bf35e7409cab54bdcad05a8cf7732d47e5ab5f",
+        "url": "https://raw.githubusercontent.com/quartznet/quartznet/0ee95b0e8ddd9cd1edd9c0894994f92f826ab510/license.txt",
+        "revision": "0ee95b0e8ddd9cd1edd9c0894994f92f826ab510",
         "httpStatus": 200,
         "status": "collected"
       }
