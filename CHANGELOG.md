@@ -1,5 +1,15 @@
 # Changelog
 
+## [1.8.2](https://github.com/air-hand-org/jobdeck-ui/compare/v1.8.1...v1.8.2) (2026-12-04)
+
+
+### Bug Fixes
+
+* **deps:** update dependency quartz to 4.9.0 ([#138](https://github.com/air-hand-org/jobdeck-ui/issues/138)) ([7f4ce39](https://github.com/air-hand-org/jobdeck-ui/commit/7f4ce39c2b34d2521982f4317156f1ed08bd01a7))
+* **deps:** update dependency quartz.extensions.hosting to 4.9.0 ([#139](https://github.com/air-hand-org/jobdeck-ui/issues/139)) ([879148e](https://github.com/air-hand-org/jobdeck-ui/commit/879148e5af943066e2f1160dbd96948910da8559))
+* **deps:** update openiddict monorepo to 7.10.0 ([#136](https://github.com/air-hand-org/jobdeck-ui/issues/136)) ([6080d80](https://github.com/air-hand-org/jobdeck-ui/commit/6080d805ee6559ed0f6d50a84b3db47c144c978c))
+* **deps:** update quartznet monorepo to 4.9.1 ([#140](https://github.com/air-hand-org/jobdeck-ui/issues/140)) ([09f5eae](https://github.com/air-hand-org/jobdeck-ui/commit/09f5eae3eeb11a93fbcc480b71fd1b0407e77c51))
+
 ## [1.8.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.8.0...v1.8.1) (2026-12-02)
 
 
