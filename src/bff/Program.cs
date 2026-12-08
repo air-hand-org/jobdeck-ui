@@ -44,7 +44,8 @@ builder.Services.AddOpenTelemetry()
         .AddSource(UiTelemetry.ActivitySourceName)
         ;
 
-      if (!string.IsNullOrWhiteSpace(builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"]))
+      if (!string.IsNullOrWhiteSpace(builder.Configuration["OTEL_EXPORTER_OTLP_TRACES_ENDPOINT"]) ||
+          !string.IsNullOrWhiteSpace(builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"]))
       {
           tracing.AddOtlpExporter();
       }
