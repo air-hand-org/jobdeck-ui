@@ -595,17 +595,17 @@
   },
   {
     "id": "Jobdeck.Auth.Contracts",
-    "version": "1.6.2",
+    "version": "1.6.3",
     "source": "restored-nupkg",
-    "packagePath": "jobdeck.auth.contracts/1.6.2/jobdeck.auth.contracts.1.6.2.nupkg",
-    "nupkgSha256": "dc8233c89045b0f7949a76924a4898496b7510edcd0535233e00724eab162dec",
+    "packagePath": "jobdeck.auth.contracts/1.6.3/jobdeck.auth.contracts.1.6.3.nupkg",
+    "nupkgSha256": "7ff17f17c936121e08f133f5abc855379b3dccf9f7de3b27e3229154a503372c",
     "nuspecPath": "Jobdeck.Auth.Contracts.nuspec",
     "licenseType": "expression",
     "license": "MIT AND Apache-2.0",
     "licenseUrl": "https://licenses.nuget.org/MIT%20AND%20Apache-2.0",
     "repository": {
       "type": "git",
-      "commit": "e2d9cc4a8a14ee7ca0d19c1f8ad46a995ce5e973"
+      "commit": "79f30ad14e9201b8acebbd592da86caf7528c8cd"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
