@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.9.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.8.2...v1.9.0) (2026-12-10)
+
+
+### Features
+
+* **telemetry:** support the UI-to-auth trace trial ([66f4df8](https://github.com/air-hand-org/jobdeck-ui/commit/66f4df83524d0fc273787141a134315eb2405fb1))
+* **telemetry:** verify trace propagation for GitHub token exchange ([#146](https://github.com/air-hand-org/jobdeck-ui/issues/146)) ([66f4df8](https://github.com/air-hand-org/jobdeck-ui/commit/66f4df83524d0fc273787141a134315eb2405fb1))
+
+
+### Bug Fixes
+
+* **deps:** patch Microsoft.Bcl.Cryptography ([#152](https://github.com/air-hand-org/jobdeck-ui/issues/152)) ([ac9d16d](https://github.com/air-hand-org/jobdeck-ui/commit/ac9d16d700e3cddaa45d23c7fd29def01da3adc9))
+* **deps:** update dependency jobdeck.auth.contracts to 1.6.3 ([#148](https://github.com/air-hand-org/jobdeck-ui/issues/148)) ([e81eb2e](https://github.com/air-hand-org/jobdeck-ui/commit/e81eb2e14f6f690d91da08242eef83dc55e1b59a))
+* **deps:** update dependency jobdeck.job.contracts to 1.3.3 ([#149](https://github.com/air-hand-org/jobdeck-ui/issues/149)) ([fa5b0b3](https://github.com/air-hand-org/jobdeck-ui/commit/fa5b0b37be10739589c46c413054ecc81ab7dccc))
+* **deps:** update dependency xunit.v3 to 4.0.4 ([#144](https://github.com/air-hand-org/jobdeck-ui/issues/144)) ([68154d7](https://github.com/air-hand-org/jobdeck-ui/commit/68154d7e4e67df94ed71061a8d3690947b040739))
+* **deps:** update mcr.microsoft.com/dotnet/aspnet docker tag to v11.0.1 ([#150](https://github.com/air-hand-org/jobdeck-ui/issues/150)) ([68da214](https://github.com/air-hand-org/jobdeck-ui/commit/68da2142bc2deccc18d1deef6420f1979dc44ed2))
+* **deps:** update mcr.microsoft.com/dotnet/runtime-deps docker tag to v11.0.1 ([#147](https://github.com/air-hand-org/jobdeck-ui/issues/147)) ([b94c5ce](https://github.com/air-hand-org/jobdeck-ui/commit/b94c5ced376d62d8eb89b07be174f0e1a44ef7d8))
+
 ## [1.8.2](https://github.com/air-hand-org/jobdeck-ui/compare/v1.8.1...v1.8.2) (2026-12-07)
 
 
