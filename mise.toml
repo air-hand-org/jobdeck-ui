@@ -1,5 +1,5 @@
 [tools]
-dotnet = "11.0.100"
+dotnet = "11.0.101"
 
 watchexec = "2.8.0"
 
