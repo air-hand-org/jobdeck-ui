@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.9.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.9.0...v1.9.1) (2026-12-12)
+
+
+### Bug Fixes
+
+* **deps:** update .net to 11.0.1 ([#158](https://github.com/air-hand-org/jobdeck-ui/issues/158)) ([996382f](https://github.com/air-hand-org/jobdeck-ui/commit/996382f6b21abab754596d6af9811e6b16d4969f))
+* **deps:** update dependency dotnet-sdk to v11.0.101 ([#155](https://github.com/air-hand-org/jobdeck-ui/issues/155)) ([b05a089](https://github.com/air-hand-org/jobdeck-ui/commit/b05a0894e0823c9ac72e61b6c7e69d67215d0598))
+* **deps:** update dependency microsoft.bcl.cryptography to v11 ([#153](https://github.com/air-hand-org/jobdeck-ui/issues/153)) ([1375ef0](https://github.com/air-hand-org/jobdeck-ui/commit/1375ef0276b2df91f8407681ef0a0ad297e867ec))
+
 ## [1.9.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.8.2...v1.9.0) (2026-12-10)
 
 
