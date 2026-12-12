@@ -1,7 +1,7 @@
 [tools]
 dotnet = "11.0.101"
 
-watchexec = "2.8.0"
+watchexec = "2.9.0"
 
 "dotnet:dotnet-ef" = "11.0.0"
 
