@@ -1060,10 +1060,10 @@
   },
   {
     "id": "Microsoft.Bcl.Cryptography",
-    "version": "10.0.16",
+    "version": "11.0.1",
     "source": "restored-nupkg",
-    "packagePath": "microsoft.bcl.cryptography/10.0.16/microsoft.bcl.cryptography.10.0.16.nupkg",
-    "nupkgSha256": "9402875f0eb9fb8c4a314b33f69e4046dd471fb163a6869a5948e5f9ac11d97b",
+    "packagePath": "microsoft.bcl.cryptography/11.0.1/microsoft.bcl.cryptography.11.0.1.nupkg",
+    "nupkgSha256": "1b4b40cd3fdf7c36f8eaf2ef90d2170818126d91c5b70d1df8d9e926e1f36eff",
     "nuspecPath": "Microsoft.Bcl.Cryptography.nuspec",
     "licenseType": "expression",
     "license": "MIT",
@@ -1071,15 +1071,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/dotnet/dotnet",
-      "commit": "70751fcf866e05a69b085a8d9e233b5da81aef80"
+      "commit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+      "nuspecCommit": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
       "tag": null,
-      "resolvedSha": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+      "resolvedSha": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -1088,42 +1088,42 @@
     "documents": [
       {
         "path": "THIRD-PARTY-NOTICES.TXT",
-        "sha256": "30223b42688d7bd349b4dcf0008ee14b4f2364a6a7fc504ee2e4276f873c7e20",
-        "bytes": 83209
+        "sha256": "51fe2cc0347f36b3a22952fc7490e7ced90a557d5ce71344c1692f027285e66d",
+        "bytes": 98785
       }
     ],
     "sourceDocuments": [
       {
-        "path": "70751fcf866e05a69b085a8d9e233b5da81aef80/LICENSE.TXT",
-        "url": "https://raw.githubusercontent.com/dotnet/dotnet/70751fcf866e05a69b085a8d9e233b5da81aef80/LICENSE.TXT",
-        "revision": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+        "path": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9/LICENSE.TXT",
+        "url": "https://raw.githubusercontent.com/dotnet/dotnet/d203efbcc95e6e682202de9bfe890a1bfd20a3f9/LICENSE.TXT",
+        "revision": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
         "sha256": "ae48df11a335dc1a615f4f938b69cba73bcf4485c4f97af49b38efb0f216353b",
         "bytes": 1115
       },
       {
-        "path": "70751fcf866e05a69b085a8d9e233b5da81aef80/THIRD-PARTY-NOTICES.txt",
-        "url": "https://raw.githubusercontent.com/dotnet/dotnet/70751fcf866e05a69b085a8d9e233b5da81aef80/THIRD-PARTY-NOTICES.txt",
-        "revision": "70751fcf866e05a69b085a8d9e233b5da81aef80",
-        "sha256": "aa50d5f812efc707aacf96f001e7d1daff85abf9e01608fd3eabb052e04eee2f",
-        "bytes": 270648
+        "path": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9/THIRD-PARTY-NOTICES.txt",
+        "url": "https://raw.githubusercontent.com/dotnet/dotnet/d203efbcc95e6e682202de9bfe890a1bfd20a3f9/THIRD-PARTY-NOTICES.txt",
+        "revision": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
+        "sha256": "d5dc33c0ed7dcf4b4360c00f7fc26a7321c6c41ac00e80af972fda20eadfd35a",
+        "bytes": 799362
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/dotnet/dotnet/git/trees/70751fcf866e05a69b085a8d9e233b5da81aef80",
-        "revision": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+        "apiPath": "repos/dotnet/dotnet/git/trees/d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
+        "revision": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/dotnet/dotnet/70751fcf866e05a69b085a8d9e233b5da81aef80/LICENSE.TXT",
-        "revision": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+        "url": "https://raw.githubusercontent.com/dotnet/dotnet/d203efbcc95e6e682202de9bfe890a1bfd20a3f9/LICENSE.TXT",
+        "revision": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
         "httpStatus": 200,
         "status": "collected"
       },
       {
-        "url": "https://raw.githubusercontent.com/dotnet/dotnet/70751fcf866e05a69b085a8d9e233b5da81aef80/THIRD-PARTY-NOTICES.txt",
-        "revision": "70751fcf866e05a69b085a8d9e233b5da81aef80",
+        "url": "https://raw.githubusercontent.com/dotnet/dotnet/d203efbcc95e6e682202de9bfe890a1bfd20a3f9/THIRD-PARTY-NOTICES.txt",
+        "revision": "d203efbcc95e6e682202de9bfe890a1bfd20a3f9",
         "httpStatus": 200,
         "status": "collected"
       }
