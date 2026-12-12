@@ -27,7 +27,7 @@ jobs:
         env:
           MISE_NO_ENV: '1'
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/init@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.language == 'csharp' && 'manual' || 'none' }}
@@ -38,6 +38,6 @@ jobs:
           NuGetPackageSourceCredentials_github: "Username=${{ github.actor }};Password=${{ github.token }}"
         run: dotnet build src/bff/ui.csproj --configuration Release --no-incremental /p:UseSharedCompilation=false
       - name: Analyze
-        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
+        uses: github/codeql-action/analyze@819595899d1cfe1cc8699600736abce75d59edb3 # v4.39.6
         with:
           category: /language:${{ matrix.language }}
