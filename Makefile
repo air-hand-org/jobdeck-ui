@@ -23,3 +23,7 @@ check-clean:
 .PHONY: test
 test:
 	bash scripts/with-test-postgres.sh $(MAKE) cs-test
+
+.PHONY: schema-docs
+schema-docs:
+	bash scripts/with-test-postgres.sh bash scripts/schema-docs.sh

@@ -1,0 +1,8 @@
+name: jobdeck-ui
+docPath: docs/schema
+format:
+  sort: true
+er:
+  format: mermaid
+include:
+  - ui.*

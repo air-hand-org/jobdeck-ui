@@ -16,5 +16,6 @@ trap cleanup EXIT
 
 "${compose[@]}" up --detach --wait --wait-timeout 90 postgres
 address=$("${compose[@]}" port postgres 5432)
-export UI_TEST_POSTGRES="Host=127.0.0.1;Port=${address##*:};Database=ui_test;Username=postgres"
+export POSTGRES_PORT="${address##*:}"
+export UI_TEST_POSTGRES="Host=127.0.0.1;Port=$POSTGRES_PORT;Database=ui_test;Username=postgres"
 "$@"
