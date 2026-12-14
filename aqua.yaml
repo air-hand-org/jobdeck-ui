@@ -11,5 +11,6 @@ registries:
 - type: standard
   ref: v4.600.0 # renovate: depName=aquaproj/aqua-registry
 packages:
+- name: k1LoW/tbls@v1.97.0
 - name: jqlang/jq@jq-1.8.2
 - name: koalaman/shellcheck@v0.12.0

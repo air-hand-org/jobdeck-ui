@@ -23,3 +23,11 @@ check-clean:
 .PHONY: test
 test:
 	bash scripts/with-test-postgres.sh $(MAKE) cs-test
+
+.PHONY: schema-docs
+schema-docs:
+	bash scripts/with-test-postgres.sh bash scripts/schema-docs.sh
+
+.PHONY: schema-erd
+schema-erd:
+	liam erd build --format tbls --input docs/schema/schema.json --output-dir pages/schema-erd

@@ -1,0 +1,757 @@
+{
+  "name": "jobdeck-ui",
+  "tables": [
+    {
+      "name": "ui.DataProtectionKeys",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "FriendlyName",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Id",
+          "type": "integer",
+          "nullable": false
+        },
+        {
+          "name": "Xml",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "name": "PK_DataProtectionKeys",
+          "def": "CREATE UNIQUE INDEX \"PK_DataProtectionKeys\" ON ui.\"DataProtectionKeys\" USING btree (\"Id\")",
+          "table": "ui.DataProtectionKeys",
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "DataProtectionKeys_Id_not_null",
+          "type": "n",
+          "def": "NOT NULL \"Id\"",
+          "table": "ui.DataProtectionKeys",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "PK_DataProtectionKeys",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"Id\")",
+          "table": "ui.DataProtectionKeys",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ui.OpenIddictApplications",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "ApplicationType",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "ClientId",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "ClientSecret",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "ClientType",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "ConcurrencyToken",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "ConsentType",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "DisplayName",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "DisplayNames",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Id",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "JsonWebKeySet",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Permissions",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "PostLogoutRedirectUris",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Properties",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "RedirectUris",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Requirements",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Settings",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "name": "IX_OpenIddictApplications_ClientId",
+          "def": "CREATE UNIQUE INDEX \"IX_OpenIddictApplications_ClientId\" ON ui.\"OpenIddictApplications\" USING btree (\"ClientId\")",
+          "table": "ui.OpenIddictApplications",
+          "columns": [
+            "ClientId"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictApplications",
+          "def": "CREATE UNIQUE INDEX \"PK_OpenIddictApplications\" ON ui.\"OpenIddictApplications\" USING btree (\"Id\")",
+          "table": "ui.OpenIddictApplications",
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "OpenIddictApplications_Id_not_null",
+          "type": "n",
+          "def": "NOT NULL \"Id\"",
+          "table": "ui.OpenIddictApplications",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictApplications",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"Id\")",
+          "table": "ui.OpenIddictApplications",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ui.OpenIddictAuthorizations",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "ApplicationId",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "ConcurrencyToken",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "CreationDate",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "Id",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "Properties",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Scopes",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Status",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "Subject",
+          "type": "varchar(400)",
+          "nullable": true
+        },
+        {
+          "name": "Type",
+          "type": "varchar(50)",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "name": "IX_OpenIddictAuthorizations_ApplicationId_Status_Subject_Type",
+          "def": "CREATE INDEX \"IX_OpenIddictAuthorizations_ApplicationId_Status_Subject_Type\" ON ui.\"OpenIddictAuthorizations\" USING btree (\"ApplicationId\", \"Status\", \"Subject\", \"Type\")",
+          "table": "ui.OpenIddictAuthorizations",
+          "columns": [
+            "ApplicationId",
+            "Status",
+            "Subject",
+            "Type"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictAuthorizations",
+          "def": "CREATE UNIQUE INDEX \"PK_OpenIddictAuthorizations\" ON ui.\"OpenIddictAuthorizations\" USING btree (\"Id\")",
+          "table": "ui.OpenIddictAuthorizations",
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "FK_OpenIddictAuthorizations_OpenIddictApplications_Application~",
+          "type": "FOREIGN KEY",
+          "def": "FOREIGN KEY (\"ApplicationId\") REFERENCES ui.\"OpenIddictApplications\"(\"Id\")",
+          "table": "ui.OpenIddictAuthorizations",
+          "referenced_table": "ui.OpenIddictApplications",
+          "columns": [
+            "ApplicationId"
+          ],
+          "referenced_columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "OpenIddictAuthorizations_Id_not_null",
+          "type": "n",
+          "def": "NOT NULL \"Id\"",
+          "table": "ui.OpenIddictAuthorizations",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictAuthorizations",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"Id\")",
+          "table": "ui.OpenIddictAuthorizations",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ui.OpenIddictScopes",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "ConcurrencyToken",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "Description",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Descriptions",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "DisplayName",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "DisplayNames",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Id",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "Name",
+          "type": "varchar(200)",
+          "nullable": true
+        },
+        {
+          "name": "Properties",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Resources",
+          "type": "text",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "name": "IX_OpenIddictScopes_Name",
+          "def": "CREATE UNIQUE INDEX \"IX_OpenIddictScopes_Name\" ON ui.\"OpenIddictScopes\" USING btree (\"Name\")",
+          "table": "ui.OpenIddictScopes",
+          "columns": [
+            "Name"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictScopes",
+          "def": "CREATE UNIQUE INDEX \"PK_OpenIddictScopes\" ON ui.\"OpenIddictScopes\" USING btree (\"Id\")",
+          "table": "ui.OpenIddictScopes",
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "OpenIddictScopes_Id_not_null",
+          "type": "n",
+          "def": "NOT NULL \"Id\"",
+          "table": "ui.OpenIddictScopes",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictScopes",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"Id\")",
+          "table": "ui.OpenIddictScopes",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ui.OpenIddictTokens",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "ApplicationId",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "AuthorizationId",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "ConcurrencyToken",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "CreationDate",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "ExpirationDate",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "Id",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "Payload",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "Properties",
+          "type": "text",
+          "nullable": true
+        },
+        {
+          "name": "RedemptionDate",
+          "type": "timestamp with time zone",
+          "nullable": true
+        },
+        {
+          "name": "ReferenceId",
+          "type": "varchar(100)",
+          "nullable": true
+        },
+        {
+          "name": "Status",
+          "type": "varchar(50)",
+          "nullable": true
+        },
+        {
+          "name": "Subject",
+          "type": "varchar(400)",
+          "nullable": true
+        },
+        {
+          "name": "Type",
+          "type": "varchar(150)",
+          "nullable": true
+        }
+      ],
+      "indexes": [
+        {
+          "name": "IX_OpenIddictTokens_ApplicationId_Status_Subject_Type",
+          "def": "CREATE INDEX \"IX_OpenIddictTokens_ApplicationId_Status_Subject_Type\" ON ui.\"OpenIddictTokens\" USING btree (\"ApplicationId\", \"Status\", \"Subject\", \"Type\")",
+          "table": "ui.OpenIddictTokens",
+          "columns": [
+            "ApplicationId",
+            "Status",
+            "Subject",
+            "Type"
+          ]
+        },
+        {
+          "name": "IX_OpenIddictTokens_AuthorizationId",
+          "def": "CREATE INDEX \"IX_OpenIddictTokens_AuthorizationId\" ON ui.\"OpenIddictTokens\" USING btree (\"AuthorizationId\")",
+          "table": "ui.OpenIddictTokens",
+          "columns": [
+            "AuthorizationId"
+          ]
+        },
+        {
+          "name": "IX_OpenIddictTokens_ReferenceId",
+          "def": "CREATE UNIQUE INDEX \"IX_OpenIddictTokens_ReferenceId\" ON ui.\"OpenIddictTokens\" USING btree (\"ReferenceId\")",
+          "table": "ui.OpenIddictTokens",
+          "columns": [
+            "ReferenceId"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictTokens",
+          "def": "CREATE UNIQUE INDEX \"PK_OpenIddictTokens\" ON ui.\"OpenIddictTokens\" USING btree (\"Id\")",
+          "table": "ui.OpenIddictTokens",
+          "columns": [
+            "Id"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "FK_OpenIddictTokens_OpenIddictApplications_ApplicationId",
+          "type": "FOREIGN KEY",
+          "def": "FOREIGN KEY (\"ApplicationId\") REFERENCES ui.\"OpenIddictApplications\"(\"Id\")",
+          "table": "ui.OpenIddictTokens",
+          "referenced_table": "ui.OpenIddictApplications",
+          "columns": [
+            "ApplicationId"
+          ],
+          "referenced_columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "FK_OpenIddictTokens_OpenIddictAuthorizations_AuthorizationId",
+          "type": "FOREIGN KEY",
+          "def": "FOREIGN KEY (\"AuthorizationId\") REFERENCES ui.\"OpenIddictAuthorizations\"(\"Id\")",
+          "table": "ui.OpenIddictTokens",
+          "referenced_table": "ui.OpenIddictAuthorizations",
+          "columns": [
+            "AuthorizationId"
+          ],
+          "referenced_columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "OpenIddictTokens_Id_not_null",
+          "type": "n",
+          "def": "NOT NULL \"Id\"",
+          "table": "ui.OpenIddictTokens",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        },
+        {
+          "name": "PK_OpenIddictTokens",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"Id\")",
+          "table": "ui.OpenIddictTokens",
+          "referenced_table": "",
+          "columns": [
+            "Id"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ui.Profiles",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "Name",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "SessionId",
+          "type": "uuid",
+          "nullable": false
+        }
+      ],
+      "indexes": [
+        {
+          "name": "PK_Profiles",
+          "def": "CREATE UNIQUE INDEX \"PK_Profiles\" ON ui.\"Profiles\" USING btree (\"SessionId\")",
+          "table": "ui.Profiles",
+          "columns": [
+            "SessionId"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "FK_Profiles_Sessions_SessionId",
+          "type": "FOREIGN KEY",
+          "def": "FOREIGN KEY (\"SessionId\") REFERENCES ui.\"Sessions\"(\"SessionId\") ON DELETE CASCADE",
+          "table": "ui.Profiles",
+          "referenced_table": "ui.Sessions",
+          "columns": [
+            "SessionId"
+          ],
+          "referenced_columns": [
+            "SessionId"
+          ]
+        },
+        {
+          "name": "PK_Profiles",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"SessionId\")",
+          "table": "ui.Profiles",
+          "referenced_table": "",
+          "columns": [
+            "SessionId"
+          ]
+        },
+        {
+          "name": "Profiles_Name_not_null",
+          "type": "n",
+          "def": "NOT NULL \"Name\"",
+          "table": "ui.Profiles",
+          "referenced_table": "",
+          "columns": [
+            "Name"
+          ]
+        },
+        {
+          "name": "Profiles_SessionId_not_null",
+          "type": "n",
+          "def": "NOT NULL \"SessionId\"",
+          "table": "ui.Profiles",
+          "referenced_table": "",
+          "columns": [
+            "SessionId"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "ui.Sessions",
+      "type": "BASE TABLE",
+      "columns": [
+        {
+          "name": "AccessToken",
+          "type": "text",
+          "nullable": false
+        },
+        {
+          "name": "ExpiresAt",
+          "type": "timestamp with time zone",
+          "nullable": false
+        },
+        {
+          "name": "SessionId",
+          "type": "uuid",
+          "nullable": false
+        }
+      ],
+      "indexes": [
+        {
+          "name": "IX_Sessions_ExpiresAt",
+          "def": "CREATE INDEX \"IX_Sessions_ExpiresAt\" ON ui.\"Sessions\" USING btree (\"ExpiresAt\")",
+          "table": "ui.Sessions",
+          "columns": [
+            "ExpiresAt"
+          ]
+        },
+        {
+          "name": "PK_Sessions",
+          "def": "CREATE UNIQUE INDEX \"PK_Sessions\" ON ui.\"Sessions\" USING btree (\"SessionId\")",
+          "table": "ui.Sessions",
+          "columns": [
+            "SessionId"
+          ]
+        }
+      ],
+      "constraints": [
+        {
+          "name": "PK_Sessions",
+          "type": "PRIMARY KEY",
+          "def": "PRIMARY KEY (\"SessionId\")",
+          "table": "ui.Sessions",
+          "referenced_table": "",
+          "columns": [
+            "SessionId"
+          ]
+        },
+        {
+          "name": "Sessions_AccessToken_not_null",
+          "type": "n",
+          "def": "NOT NULL \"AccessToken\"",
+          "table": "ui.Sessions",
+          "referenced_table": "",
+          "columns": [
+            "AccessToken"
+          ]
+        },
+        {
+          "name": "Sessions_ExpiresAt_not_null",
+          "type": "n",
+          "def": "NOT NULL \"ExpiresAt\"",
+          "table": "ui.Sessions",
+          "referenced_table": "",
+          "columns": [
+            "ExpiresAt"
+          ]
+        },
+        {
+          "name": "Sessions_SessionId_not_null",
+          "type": "n",
+          "def": "NOT NULL \"SessionId\"",
+          "table": "ui.Sessions",
+          "referenced_table": "",
+          "columns": [
+            "SessionId"
+          ]
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "table": "ui.OpenIddictAuthorizations",
+      "columns": [
+        "ApplicationId"
+      ],
+      "cardinality": "zero_or_more",
+      "parent_table": "ui.OpenIddictApplications",
+      "parent_columns": [
+        "Id"
+      ],
+      "parent_cardinality": "zero_or_one",
+      "def": "FOREIGN KEY (\"ApplicationId\") REFERENCES ui.\"OpenIddictApplications\"(\"Id\")"
+    },
+    {
+      "table": "ui.OpenIddictTokens",
+      "columns": [
+        "ApplicationId"
+      ],
+      "cardinality": "zero_or_more",
+      "parent_table": "ui.OpenIddictApplications",
+      "parent_columns": [
+        "Id"
+      ],
+      "parent_cardinality": "zero_or_one",
+      "def": "FOREIGN KEY (\"ApplicationId\") REFERENCES ui.\"OpenIddictApplications\"(\"Id\")"
+    },
+    {
+      "table": "ui.OpenIddictTokens",
+      "columns": [
+        "AuthorizationId"
+      ],
+      "cardinality": "zero_or_more",
+      "parent_table": "ui.OpenIddictAuthorizations",
+      "parent_columns": [
+        "Id"
+      ],
+      "parent_cardinality": "zero_or_one",
+      "def": "FOREIGN KEY (\"AuthorizationId\") REFERENCES ui.\"OpenIddictAuthorizations\"(\"Id\")"
+    },
+    {
+      "table": "ui.Profiles",
+      "columns": [
+        "SessionId"
+      ],
+      "cardinality": "zero_or_one",
+      "parent_table": "ui.Sessions",
+      "parent_columns": [
+        "SessionId"
+      ],
+      "parent_cardinality": "exactly_one",
+      "def": "FOREIGN KEY (\"SessionId\") REFERENCES ui.\"Sessions\"(\"SessionId\") ON DELETE CASCADE"
+    }
+  ],
+  "driver": {
+    "name": "postgres",
+    "meta": {
+      "current_schema": "public",
+      "search_paths": [
+        "postgres",
+        "public"
+      ],
+      "dict": {
+        "Functions": "Stored procedures and functions"
+      }
+    }
+  }
+}

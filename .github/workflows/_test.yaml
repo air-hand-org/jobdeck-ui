@@ -32,6 +32,8 @@ jobs:
             nuget-${{ runner.os }}-
       - name: build
         run: make build
+      - name: Generate schema documentation
+        run: make schema-docs
       - name: lint
         run: make lint
       - name: test
