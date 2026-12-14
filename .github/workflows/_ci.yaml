@@ -42,3 +42,11 @@ jobs:
       contents: read
       packages: read
       security-events: write
+
+  pages-preview:
+    if: github.event_name == 'pull_request'
+    uses: $/.github/workflows/_pages.yaml
+    permissions:
+      contents: read
+    with:
+      artifact-name: pages-preview

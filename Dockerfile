@@ -14,7 +14,7 @@ RUN apt-get update \
 COPY mise.toml NuGet.Config .editorconfig Directory.Build.props ./
 COPY src/bff/ui.csproj src/bff/
 COPY src/client/ui.Client.csproj src/client/
-RUN mise install && mise reshim
+RUN mise install dotnet dotnet:dotnet-ef && mise reshim
 RUN --mount=type=secret,id=github_packages_token \
     NuGetPackageSourceCredentials_github="Username=air-hand-org;Password=$(cat /run/secrets/github_packages_token)" \
     dotnet restore src/bff/ui.csproj

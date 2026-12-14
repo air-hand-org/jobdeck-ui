@@ -1,4 +1,6 @@
 [tools]
+node = "26.15.0"
+"npm:@liam-hq/cli" = { version = "0.7.24", trust_policy_excludes = ["@swc/core@1.12.11"] }
 dotnet = "11.0.101"
 
 watchexec = "2.8.0"

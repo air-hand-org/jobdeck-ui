@@ -1,5 +1,10 @@
 # jobdeck-ui
 
+## Database schema
+
+Run `make build` then `make schema-docs` to regenerate the [tbls documentation](docs/schema/README.md) from the EF migration bundle on disposable PostgreSQL (Docker Compose).
+Run `make schema-erd` to build the [Liam ERD](https://air-hand-org.github.io/jobdeck-ui/schema-erd/) locally in `pages/schema-erd/`.
+
 ## Application structure
 
 - `src/client/ui.Client.csproj`: Blazor WebAssembly pages, forms and browser gRPC-Web clients.
