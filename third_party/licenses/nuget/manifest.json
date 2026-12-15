@@ -1,10 +1,10 @@
 [
   {
     "id": "Google.Protobuf",
-    "version": "3.36.2",
+    "version": "3.37.0",
     "source": "restored-nupkg",
-    "packagePath": "google.protobuf/3.36.2/google.protobuf.3.36.2.nupkg",
-    "nupkgSha256": "1182590db175f9057707857a1df48b217226d0732716cd353fa4aa4683d38dcb",
+    "packagePath": "google.protobuf/3.37.0/google.protobuf.3.37.0.nupkg",
+    "nupkgSha256": "3dd99888ebb53135f7f197c76c6d9fa489d7004fef450f6b4a8d4d351864d3c5",
     "nuspecPath": "Google.Protobuf.nuspec",
     "licenseType": "expression",
     "license": "BSD-3-Clause",
@@ -12,15 +12,15 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/protocolbuffers/protobuf.git",
-      "commit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55"
+      "commit": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
     "sourceRetrieval": "nuspec-commit-then-exact-version-tags",
     "sourceResolution": {
-      "nuspecCommit": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+      "nuspecCommit": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
       "tag": null,
-      "resolvedSha": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+      "resolvedSha": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
       "provenance": "nuspec-commit",
       "fallbackReason": null,
       "nuspecCommitMismatch": false,
@@ -29,23 +29,23 @@
     "documents": [],
     "sourceDocuments": [
       {
-        "path": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55/LICENSE",
-        "url": "https://raw.githubusercontent.com/protocolbuffers/protobuf/2c74169b34066ceb8ddb6b882fcb3fb32d737a55/LICENSE",
-        "revision": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+        "path": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3/LICENSE",
+        "url": "https://raw.githubusercontent.com/protocolbuffers/protobuf/0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3/LICENSE",
+        "revision": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
         "sha256": "6e5e117324afd944dcf67f36cf329843bc1a92229a8cd9bb573d7a83130fea7d",
         "bytes": 1732
       }
     ],
     "sourceAttempts": [
       {
-        "apiPath": "repos/protocolbuffers/protobuf/git/trees/2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
-        "revision": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+        "apiPath": "repos/protocolbuffers/protobuf/git/trees/0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
+        "revision": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
         "httpStatus": 200,
         "status": "root-listed"
       },
       {
-        "url": "https://raw.githubusercontent.com/protocolbuffers/protobuf/2c74169b34066ceb8ddb6b882fcb3fb32d737a55/LICENSE",
-        "revision": "2c74169b34066ceb8ddb6b882fcb3fb32d737a55",
+        "url": "https://raw.githubusercontent.com/protocolbuffers/protobuf/0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3/LICENSE",
+        "revision": "0ff1aa5eaf4fca1b1c1c6c857182328d02c475b3",
         "httpStatus": 200,
         "status": "collected"
       }
@@ -595,17 +595,17 @@
   },
   {
     "id": "Jobdeck.Auth.Contracts",
-    "version": "1.6.3",
+    "version": "1.6.4",
     "source": "restored-nupkg",
-    "packagePath": "jobdeck.auth.contracts/1.6.3/jobdeck.auth.contracts.1.6.3.nupkg",
-    "nupkgSha256": "7ff17f17c936121e08f133f5abc855379b3dccf9f7de3b27e3229154a503372c",
+    "packagePath": "jobdeck.auth.contracts/1.6.4/jobdeck.auth.contracts.1.6.4.nupkg",
+    "nupkgSha256": "146f05b3eb2decb7325df2e9a2c684281239050998ae55ba9b06cd1cd6d0e4bc",
     "nuspecPath": "Jobdeck.Auth.Contracts.nuspec",
     "licenseType": "expression",
     "license": "MIT AND Apache-2.0",
     "licenseUrl": "https://licenses.nuget.org/MIT%20AND%20Apache-2.0",
     "repository": {
       "type": "git",
-      "commit": "79f30ad14e9201b8acebbd592da86caf7528c8cd"
+      "commit": "c1b60142b250caf79df7eabc78e279761e93f1cc"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
