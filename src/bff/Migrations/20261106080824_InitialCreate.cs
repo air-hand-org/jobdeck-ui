@@ -12,7 +12,10 @@ namespace ui.Bff.Migrations
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
+            migrationBuilder.EnsureSchema(name: "ui");
+
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "DataProtectionKeys",
                 columns: table => new
                 {
@@ -27,6 +30,7 @@ namespace ui.Bff.Migrations
                 });
 
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "OpenIddictApplications",
                 columns: table => new
                 {
@@ -53,6 +57,7 @@ namespace ui.Bff.Migrations
                 });
 
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "OpenIddictScopes",
                 columns: table => new
                 {
@@ -72,6 +77,7 @@ namespace ui.Bff.Migrations
                 });
 
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "Sessions",
                 columns: table => new
                 {
@@ -85,6 +91,7 @@ namespace ui.Bff.Migrations
                 });
 
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "OpenIddictAuthorizations",
                 columns: table => new
                 {
@@ -104,11 +111,13 @@ namespace ui.Bff.Migrations
                     table.ForeignKey(
                         name: "FK_OpenIddictAuthorizations_OpenIddictApplications_Application~",
                         column: x => x.ApplicationId,
+                        principalSchema: "ui",
                         principalTable: "OpenIddictApplications",
                         principalColumn: "Id");
                 });
 
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "Profiles",
                 columns: table => new
                 {
@@ -121,12 +130,14 @@ namespace ui.Bff.Migrations
                     table.ForeignKey(
                         name: "FK_Profiles_Sessions_SessionId",
                         column: x => x.SessionId,
+                        principalSchema: "ui",
                         principalTable: "Sessions",
                         principalColumn: "SessionId",
                         onDelete: ReferentialAction.Cascade);
                 });
 
             migrationBuilder.CreateTable(
+                schema: "ui",
                 name: "OpenIddictTokens",
                 columns: table => new
                 {
@@ -150,43 +161,51 @@ namespace ui.Bff.Migrations
                     table.ForeignKey(
                         name: "FK_OpenIddictTokens_OpenIddictApplications_ApplicationId",
                         column: x => x.ApplicationId,
+                        principalSchema: "ui",
                         principalTable: "OpenIddictApplications",
                         principalColumn: "Id");
                     table.ForeignKey(
                         name: "FK_OpenIddictTokens_OpenIddictAuthorizations_AuthorizationId",
                         column: x => x.AuthorizationId,
+                        principalSchema: "ui",
                         principalTable: "OpenIddictAuthorizations",
                         principalColumn: "Id");
                 });
 
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_OpenIddictApplications_ClientId",
                 table: "OpenIddictApplications",
                 column: "ClientId",
                 unique: true);
 
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_OpenIddictAuthorizations_ApplicationId_Status_Subject_Type",
                 table: "OpenIddictAuthorizations",
                 columns: new[] { "ApplicationId", "Status", "Subject", "Type" });
 
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_OpenIddictScopes_Name",
                 table: "OpenIddictScopes",
                 column: "Name",
                 unique: true);
 
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_OpenIddictTokens_ApplicationId_Status_Subject_Type",
                 table: "OpenIddictTokens",
                 columns: new[] { "ApplicationId", "Status", "Subject", "Type" });
 
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_OpenIddictTokens_AuthorizationId",
                 table: "OpenIddictTokens",
                 column: "AuthorizationId");
 
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_OpenIddictTokens_ReferenceId",
                 table: "OpenIddictTokens",
                 column: "ReferenceId",
@@ -197,24 +216,31 @@ namespace ui.Bff.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "DataProtectionKeys");
 
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "OpenIddictScopes");
 
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "OpenIddictTokens");
 
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "Profiles");
 
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "OpenIddictAuthorizations");
 
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "Sessions");
 
             migrationBuilder.DropTable(
+                schema: "ui",
                 name: "OpenIddictApplications");
         }
     }

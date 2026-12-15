@@ -11,6 +11,7 @@ namespace ui.Bff.Migrations
         protected override void Up(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.CreateIndex(
+                schema: "ui",
                 name: "IX_Sessions_ExpiresAt",
                 table: "Sessions",
                 column: "ExpiresAt");
@@ -20,6 +21,7 @@ namespace ui.Bff.Migrations
         protected override void Down(MigrationBuilder migrationBuilder)
         {
             migrationBuilder.DropIndex(
+                schema: "ui",
                 name: "IX_Sessions_ExpiresAt",
                 table: "Sessions");
         }
