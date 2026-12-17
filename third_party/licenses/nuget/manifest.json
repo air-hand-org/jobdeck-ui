@@ -4613,10 +4613,10 @@
   },
   {
     "id": "OpenTelemetry.Api.ProviderBuilderExtensions",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "source": "restored-nupkg",
-    "packagePath": "opentelemetry.api.providerbuilderextensions/1.21.0/opentelemetry.api.providerbuilderextensions.1.21.0.nupkg",
-    "nupkgSha256": "86a1ec299c715543474f57b5bdfa908c710c1bbea2cc96c418ba2c3b120c4801",
+    "packagePath": "opentelemetry.api.providerbuilderextensions/1.22.0/opentelemetry.api.providerbuilderextensions.1.22.0.nupkg",
+    "nupkgSha256": "75101a3f538bc3d5cd373044a258fa5503276b216d932d2b59b51b60f482e9f2",
     "nuspecPath": "OpenTelemetry.Api.ProviderBuilderExtensions.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4624,7 +4624,7 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/open-telemetry/opentelemetry-dotnet",
-      "commit": "51c6db11dadde6ed5019af4f42332860f1a5d8da"
+      "commit": "2563321301c8ddaed308a00add77ecfaaa341bf5"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
@@ -4649,10 +4649,10 @@
   },
   {
     "id": "OpenTelemetry.Api",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "source": "restored-nupkg",
-    "packagePath": "opentelemetry.api/1.21.0/opentelemetry.api.1.21.0.nupkg",
-    "nupkgSha256": "61499c30deafd7a4566dc1ec033637ff20ae4e1d1a7793dbb07bf35757f6cac1",
+    "packagePath": "opentelemetry.api/1.22.0/opentelemetry.api.1.22.0.nupkg",
+    "nupkgSha256": "1fb12a48eba81489d13a76307fb8f656fcd20e41cc6e3c65bf07f80968c08bd6",
     "nuspecPath": "OpenTelemetry.Api.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4660,7 +4660,7 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/open-telemetry/opentelemetry-dotnet",
-      "commit": "51c6db11dadde6ed5019af4f42332860f1a5d8da"
+      "commit": "2563321301c8ddaed308a00add77ecfaaa341bf5"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
@@ -4685,10 +4685,10 @@
   },
   {
     "id": "OpenTelemetry.Exporter.OpenTelemetryProtocol",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "source": "restored-nupkg",
-    "packagePath": "opentelemetry.exporter.opentelemetryprotocol/1.21.0/opentelemetry.exporter.opentelemetryprotocol.1.21.0.nupkg",
-    "nupkgSha256": "bacf3066ad75cd9358a0c7185b67bea6fe3d1b08f06575005b2b0be7f3becb65",
+    "packagePath": "opentelemetry.exporter.opentelemetryprotocol/1.22.0/opentelemetry.exporter.opentelemetryprotocol.1.22.0.nupkg",
+    "nupkgSha256": "10dedc67f8067b11fbb0cd2a3d33bbdfd929450dfa82098150674474fd61c560",
     "nuspecPath": "OpenTelemetry.Exporter.OpenTelemetryProtocol.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4696,7 +4696,7 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/open-telemetry/opentelemetry-dotnet",
-      "commit": "51c6db11dadde6ed5019af4f42332860f1a5d8da"
+      "commit": "2563321301c8ddaed308a00add77ecfaaa341bf5"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
@@ -4721,10 +4721,10 @@
   },
   {
     "id": "OpenTelemetry.Extensions.Hosting",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "source": "restored-nupkg",
-    "packagePath": "opentelemetry.extensions.hosting/1.21.0/opentelemetry.extensions.hosting.1.21.0.nupkg",
-    "nupkgSha256": "f2458d952f058aba6bcecaba1a3b12feb42c7413e0ba899f34fcba43974698e0",
+    "packagePath": "opentelemetry.extensions.hosting/1.22.0/opentelemetry.extensions.hosting.1.22.0.nupkg",
+    "nupkgSha256": "1a621f2016e537732a4f55e36f864684ee359ba6ede16399a6aeb4de72654ad2",
     "nuspecPath": "OpenTelemetry.Extensions.Hosting.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4732,7 +4732,7 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/open-telemetry/opentelemetry-dotnet",
-      "commit": "51c6db11dadde6ed5019af4f42332860f1a5d8da"
+      "commit": "2563321301c8ddaed308a00add77ecfaaa341bf5"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
@@ -4850,10 +4850,10 @@
   },
   {
     "id": "OpenTelemetry",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "source": "restored-nupkg",
-    "packagePath": "opentelemetry/1.21.0/opentelemetry.1.21.0.nupkg",
-    "nupkgSha256": "4d9f4d2ab0304dc3cbc43dd3385ea52a4eeab7631b1a7b015e957e9082ec50fb",
+    "packagePath": "opentelemetry/1.22.0/opentelemetry.1.22.0.nupkg",
+    "nupkgSha256": "02b61abd40c5e18c63a094ad1a4558579409bf99a3b5288faabaa42c0debaadd",
     "nuspecPath": "OpenTelemetry.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4861,7 +4861,7 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/open-telemetry/opentelemetry-dotnet",
-      "commit": "51c6db11dadde6ed5019af4f42332860f1a5d8da"
+      "commit": "2563321301c8ddaed308a00add77ecfaaa341bf5"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
