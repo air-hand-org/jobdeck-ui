@@ -11,7 +11,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 
 # Restore first so NuGet packages remain cached when only application code changes.
-COPY mise.toml NuGet.Config .editorconfig Directory.Build.props ./
+COPY mise.toml global.json NuGet.Config .editorconfig Directory.Build.props ./
 COPY src/bff/ui.csproj src/bff/
 COPY src/client/ui.Client.csproj src/client/
 RUN mise install dotnet dotnet:dotnet-ef && mise reshim

@@ -51,13 +51,6 @@
       "semanticCommitType": "fix"
     },
     {
-      "description": "Use fix commits for all .NET SDK updates",
-      "matchManagers": ["custom.regex"],
-      "matchDatasources": ["dotnet-version"],
-      "matchPackageNames": ["dotnet-sdk"],
-      "semanticCommitType": "fix"
-    },
-    {
       "description": "Use fix commits for all .NET container image updates",
       "matchManagers": ["dockerfile"],
       "matchPackageNames": [
@@ -130,7 +123,7 @@
     },
     {
       "matchManagers": [
-        "custom.regex"
+        "nuget"
       ],
       "matchDatasources": [
         "dotnet-version"
@@ -182,19 +175,5 @@
       "(^|/)\\.?mise/config.*\\.toml$"
     ]
   },
-  "assigneesFromCodeOwners": true,
-  "customManagers": [
-    {
-      "customType": "regex",
-      "managerFilePatterns": [
-        "/^mise\\.toml$/"
-      ],
-      "matchStrings": [
-        "(?:^|\\n)dotnet\\s*=\\s*[\"'](?<currentValue>\\d+\\.\\d+(?:\\.\\d+)?)[\"']"
-      ],
-      "depNameTemplate": "dotnet-sdk",
-      "datasourceTemplate": "dotnet-version",
-      "versioningTemplate": "dotnet"
-    }
-  ]
+  "assigneesFromCodeOwners": true
 }
