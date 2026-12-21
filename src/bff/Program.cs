@@ -29,6 +29,7 @@ var builder = WebApplication.CreateBuilder(args);
 // Add services to the container.
 builder.Services.AddSingleton(new DemoLink(builder.Configuration["DEMO_URL"]));
 builder.Services.AddSingleton<TimeProvider>(TimeProvider.System);
+builder.Services.AddBrowserRum();
 builder.Services.AddRazorComponents()
   .AddInteractiveWebAssemblyComponents()
   ;
@@ -53,6 +54,7 @@ builder.Services.AddOpenTelemetry()
   .WithMetrics(metrics =>
   {
       metrics.AddMeter(QuartzInstrumentation.MeterName);
+      metrics.AddMeter(BrowserRumMetrics.MeterName);
 
       if (!string.IsNullOrWhiteSpace(builder.Configuration["OTEL_EXPORTER_OTLP_ENDPOINT"]))
       {
@@ -261,6 +263,7 @@ app.UseWhen(context => !ui.Bff.Request.RequestPath.IsGrpcRequest(context.Request
 app.UseHttpsRedirection();
 
 app.UseRouting();
+app.UseBrowserRumLimits();
 app.UseGrpcWeb();
 app.UsePrivateJobPages();
 app.UseAuthentication();
@@ -289,6 +292,7 @@ app.MapRazorComponents<App>()
 app.MapGrpcService<BrowserAntiforgeryService>().EnableGrpcWeb().RequireAuthorization();
 app.MapGrpcService<BrowserJobService>().EnableGrpcWeb().RequireAuthorization();
 app.MapGrpcService<BrowserExecutionService>().EnableGrpcWeb().RequireAuthorization();
+app.MapBrowserRum();
 app.MapGitHubAuthenticationEndpoints();
 
 app.Run();

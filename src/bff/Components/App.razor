@@ -1,10 +1,19 @@
-﻿<!DOCTYPE html>
+﻿@using Microsoft.AspNetCore.Antiforgery
+@inject IAntiforgery Antiforgery
+
+<!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <base href="/" />
+    @if (HttpContext is { } context && !context.Response.HasStarted && HttpMethods.IsGet(context.Request.Method) &&
+        (context.Request.Path == "/" || context.Request.Path == "/account/login" || context.Request.Path == "/account/login/" ||
+         context.Request.Path.StartsWithSegments("/jobs")))
+    {
+        <meta name="jobdeck-rum-csrf" content="@Antiforgery.GetAndStoreTokens(context).RequestToken" />
+    }
     <ResourcePreloader />
     <link rel="stylesheet" href="@Assets["lib/bootstrap/dist/css/bootstrap.min.css"]" />
     <link rel="stylesheet" href="@Assets["app.css"]" />
@@ -17,7 +26,14 @@
 <body>
     <Routes />
 
+    <script src="@Assets["lib/web-vitals/web-vitals.iife.js"]"></script>
+    <script src="@Assets["browser-rum.js"]"></script>
     <script src="@Assets["_framework/blazor.web.js"]"></script>
+    <script src="@Assets["browser-rum-blazor.js"]"></script>
 </body>
 
 </html>
+
+@code {
+    [CascadingParameter] private HttpContext? HttpContext { get; set; }
+}
