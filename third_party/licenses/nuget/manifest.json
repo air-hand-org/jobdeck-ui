@@ -4757,10 +4757,10 @@
   },
   {
     "id": "OpenTelemetry.Instrumentation.AspNetCore",
-    "version": "1.21.0",
+    "version": "1.22.0",
     "source": "restored-nupkg",
-    "packagePath": "opentelemetry.instrumentation.aspnetcore/1.21.0/opentelemetry.instrumentation.aspnetcore.1.21.0.nupkg",
-    "nupkgSha256": "fc6172987afe382ccc4413273d1f228466fb8634b15d3bd24826a83191f5a31c",
+    "packagePath": "opentelemetry.instrumentation.aspnetcore/1.22.0/opentelemetry.instrumentation.aspnetcore.1.22.0.nupkg",
+    "nupkgSha256": "7cd6f611ddeb5cc94f9f952facf06b14eaf1248b0ab19a63a068aa04fd41e49c",
     "nuspecPath": "OpenTelemetry.Instrumentation.AspNetCore.nuspec",
     "licenseType": "expression",
     "license": "Apache-2.0",
@@ -4768,7 +4768,7 @@
     "repository": {
       "type": "git",
       "url": "https://github.com/open-telemetry/opentelemetry-dotnet-contrib",
-      "commit": "2b12c9bf9d97572dc8e351ded2d4fe2ded5d2bd3"
+      "commit": "fb795f8b9d72fd96570dcd0e643ebfa61b90669a"
     },
     "status": "original-license-collected",
     "declaredLicenseFileMissing": false,
