@@ -3,10 +3,11 @@ const assert = require('node:assert/strict');
 const { readFileSync } = require('node:fs');
 const vm = require('node:vm');
 
-function run(path, resources = []) {
+function run(path, resources = [], paints = [{ name: 'first-contentful-paint', startTime: 50 }]) {
     const listeners = {};
     const sent = [];
     const metrics = {};
+    let paintObserver;
     const listen = (name, fn) => { (listeners[name] ??= []).push(fn); };
     const fire = (name) => { for (const fn of listeners[name] ?? []) { fn(); } };
     const location = new URL(path, 'https://example.test');
@@ -17,13 +18,19 @@ function run(path, resources = []) {
     };
     const context = vm.createContext({
         URL, location, document, addEventListener: listen, setTimeout: (fn) => fn(),
+        PerformanceObserver: class {
+            static supportedEntryTypes = ['paint'];
+            constructor(callback) { paintObserver = callback; }
+            observe() {}
+            disconnect() {}
+        },
         performance: {
             addEventListener: listen,
             now: () => 400,
             mark: () => ({ startTime: 400 }),
             getEntriesByType: (type) => ({
                 navigation: [{ responseStart: 30, domContentLoadedEventEnd: 80, loadEventEnd: 120 }],
-                paint: [{ name: 'first-contentful-paint', startTime: 50 }],
+                paint: paints,
                 resource: resources,
             })[type],
         },
@@ -38,8 +45,16 @@ function run(path, resources = []) {
     });
     vm.runInContext(readFileSync(`${__dirname}/../src/bff/wwwroot/browser-rum.js`, 'utf8'), context);
     context.jobdeckRum.attachBlazor();
-    return { context, document, metrics, sent, fire };
+    return { context, document, metrics, sent, fire, paint: entries => paintObserver?.({ getEntries: () => entries }) };
 }
+
+test('sends late first contentful paint once when it was unavailable at load', () => {
+    const { sent, fire, paint } = run('/', [], []);
+    fire('load');
+    paint([{ name: 'first-contentful-paint', startTime: 175 }]);
+    paint([{ name: 'first-contentful-paint', startTime: 175 }]);
+    assert.deepEqual(sent.map(({ data }) => data.fcpMs), [undefined, 175]);
+});
 
 for (const [path, page] of [['/?ignored=secret', 'home'], ['/account/login', 'login']]) {
     test(`reports ${page} document on load and final vitals on hide, without WASM`, () => {

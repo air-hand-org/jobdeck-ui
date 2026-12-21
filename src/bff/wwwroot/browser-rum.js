@@ -10,6 +10,8 @@
 
     let enhanced = false;
     let documentSent = false;
+    let fcpSent = false;
+    let observedFcp;
     let vitalsSent = false;
     let startupCaptured = false;
     // A full default buffer before this script loaded may already have dropped entries.
@@ -72,13 +74,29 @@
         }
         documentSent = true;
         const navigation = performance.getEntriesByType('navigation')[0];
-        const fcp = performance.getEntriesByType('paint').find(x => x.name === 'first-contentful-paint');
+        const fcpMs = observedFcp ?? performance.getEntriesByType('paint').find(x => x.name === 'first-contentful-paint')?.startTime;
+        fcpSent = fcpMs !== undefined;
         send({
             ttfbMs: navigation?.responseStart || undefined,
-            fcpMs: fcp?.startTime,
+            fcpMs,
             domContentLoadedMs: navigation?.domContentLoadedEventEnd || undefined,
             assets: summarize(resourceTimes(navigation?.loadEventEnd || performance.now(), false)),
         });
+    }
+
+    // The browser can expose the first paint after the load report has been sent.
+    if (globalThis.PerformanceObserver?.supportedEntryTypes?.includes('paint')) {
+        const observer = new PerformanceObserver(list => {
+            observedFcp = list.getEntries().find(x => x.name === 'first-contentful-paint')?.startTime;
+            if (observedFcp !== undefined) {
+                observer.disconnect();
+                if (documentSent && !fcpSent && initialDocument()) {
+                    fcpSent = true;
+                    send({ fcpMs: observedFcp });
+                }
+            }
+        });
+        observer.observe({ type: 'paint', buffered: true });
     }
 
     for (const [name, field] of [['LCP', 'lcpMs'], ['INP', 'inpMs'], ['CLS', 'cls']]) {
