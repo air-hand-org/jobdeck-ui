@@ -10,7 +10,6 @@ public sealed class BrowserRumStartup : ComponentBase
 {
     public const string ClientName = "browser-rum";
 
-    [Inject] private IJSRuntime Js { get; set; } = default!;
     [Inject] private IServiceProvider Services { get; set; } = default!;
 
     protected override async Task OnAfterRenderAsync(bool firstRender)
@@ -24,7 +23,8 @@ public sealed class BrowserRumStartup : ComponentBase
         try
         {
             using var timeout = new CancellationTokenSource(TimeSpan.FromSeconds(5));
-            var json = await Js.InvokeAsync<string?>("jobdeckRum.captureStartup", timeout.Token);
+            var js = Services.GetRequiredService<IJSRuntime>();
+            var json = await js.InvokeAsync<string?>("jobdeckRum.captureStartup", timeout.Token);
             var snapshot = json is null ? null : JsonSerializer.Deserialize(json, BrowserRumJsonContext.Default.StartupSnapshot);
             if (snapshot is null)
             {
