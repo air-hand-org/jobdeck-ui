@@ -694,6 +694,37 @@
     "attributionScope": "Bundled documents first; fallback checks standard repository-root names only. A collected LICENSE does not establish complete attribution. Packaged licenses may omit source NOTICE files; those are not probed when a package license is present."
   },
   {
+    "id": "Jobdeck.Rum.Contracts",
+    "version": "1.0.0",
+    "source": "restored-nupkg",
+    "packagePath": "jobdeck.rum.contracts/1.0.0/jobdeck.rum.contracts.1.0.0.nupkg",
+    "nupkgSha256": "21c1d46735327d982bc86ea2bf28de3d815ec917271235024208ea8bef802eff",
+    "nuspecPath": "Jobdeck.Rum.Contracts.nuspec",
+    "licenseType": "expression",
+    "license": "MIT",
+    "licenseUrl": "https://licenses.nuget.org/MIT",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/air-hand-org/api-contracts",
+      "commit": "a9b7f2c46488ee67557fd3ea7451f2afabad8de6"
+    },
+    "status": "original-license-collected",
+    "declaredLicenseFileMissing": false,
+    "sourceRetrieval": "not-needed-package-license-present",
+    "sourceResolution": null,
+    "documents": [
+      {
+        "path": "LICENSE",
+        "sha256": "4e359831eae751b87e7e78110a8797d479e930f7fb6e4e204750dbdf19cbfc67",
+        "bytes": 1065
+      }
+    ],
+    "sourceDocuments": [],
+    "sourceAttempts": [],
+    "errors": [],
+    "attributionScope": "Bundled documents first; fallback checks standard repository-root names only. A collected LICENSE does not establish complete attribution. Packaged licenses may omit source NOTICE files; those are not probed when a package license is present."
+  },
+  {
     "id": "Microsoft.AspNetCore.App.Internal.Assets",
     "version": "11.0.1",
     "source": "restored-nupkg",
