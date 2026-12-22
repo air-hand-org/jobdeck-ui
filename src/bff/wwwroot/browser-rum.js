@@ -1,3 +1,5 @@
+import { reportBrowserMetrics } from '/_content/Jobdeck.Rum.Contracts/metrics.js';
+
 (() => {
     const initialPath = location.pathname;
     const path = initialPath.toLowerCase().replace(/\/$/, '');
@@ -60,11 +62,7 @@
 
     function send(fields) {
         if (Object.values(fields).some(value => value !== undefined)) {
-            void fetch('/rum/v1/metrics', {
-                method: 'POST', mode: 'same-origin', credentials: 'same-origin', keepalive: true,
-                headers: { 'Content-Type': 'application/json', 'X-CSRF-TOKEN': token },
-                body: JSON.stringify({ page, ...fields }),
-            }).catch(() => {});
+            void reportBrowserMetrics({ page, ...fields }, token).catch(() => {});
         }
     }
 
@@ -131,13 +129,13 @@
         attachBlazor() {
             globalThis.Blazor?.addEventListener('enhancedload', () => { enhanced = true; });
         },
-        captureStartup() {
+        firstInteractiveRender() {
             if (page !== 'jobs' || startupCaptured || !initialDocument()) {
-                return null;
+                return;
             }
             startupCaptured = true;
             const durationMs = performance.mark('jobdeck:first-interactive-wasm-render').startTime;
-            return JSON.stringify({ page, token, durationMs, resources: resourceTimes(durationMs, true) });
+            send({ wasm: { durationMs, framework: summarize(resourceTimes(durationMs, true)) } });
         },
     };
 })();

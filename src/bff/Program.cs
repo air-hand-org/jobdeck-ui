@@ -267,6 +267,7 @@ app.UseBrowserRumLimits();
 app.UseGrpcWeb();
 app.UsePrivateJobPages();
 app.UseAuthentication();
+app.UseBrowserRumValidation();
 app.UseAuthorization();
 app.UseAntiforgery();
 

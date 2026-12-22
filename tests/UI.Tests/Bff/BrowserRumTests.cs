@@ -17,7 +17,6 @@ using ui.Bff.Client;
 using ui.Bff.Components;
 using ui.Bff.Endpoints;
 using ui.Bff.Session;
-using ui.Client.Telemetry;
 using JobIndex = ui.Client.Components.Pages.JobPages.Index;
 
 namespace UI.Tests.Bff;
@@ -51,9 +50,11 @@ public sealed class BrowserRumTests
     [InlineData("{\"page\":\"home\",\"ttfbMs\":24}", "valid", "https://cross-origin.test", HttpStatusCode.Forbidden)]
     [InlineData("{\"page\":\"/jobs/private\",\"ttfbMs\":24}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":\"NaN\"}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
+    [InlineData("{\"page\":\"home\",\"ttfbMs\":\"24\"}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":-1}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":90,\"fcpMs\":80}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"assets\":{\"durationMs\":10,\"transferBytes\":0,\"cachedCount\":2,\"classifiableCount\":1}}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
+    [InlineData("{\"page\":\"home\",\"assets\":{\"durationMs\":10,\"transferBytes\":0,\"cachedCount\":-1,\"classifiableCount\":0}}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"jobs\",\"ttfbMs\":10,\"wasm\":{\"durationMs\":30}}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"auth\":\"authenticated\",\"ttfbMs\":10}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     public async Task RejectedReportsRecordNothing(string body, string tokenMode, string origin, HttpStatusCode status)
@@ -91,22 +92,6 @@ public sealed class BrowserRumTests
     }
 
     [Fact]
-    public void FrameworkSummaryUsesElapsedWindowAndExcludesUnknownCacheEntries()
-    {
-        var summary = Assert.IsType<BrowserAssetTiming>(BrowserRumStartup.Summarize([
-            new(110, 240, 200, 500),
-            new(90, 280, 0, 700),
-            new(95, 220, 0, 0),
-        ]));
-
-        Assert.Equal(190, summary.DurationMs);
-        Assert.Equal(200UL, summary.TransferBytes);
-        Assert.Equal(2U, summary.ClassifiableCount);
-        Assert.Equal(1U, summary.CachedCount);
-        Assert.Null(BrowserRumStartup.Summarize([new(25, 10, 20, 20)]));
-    }
-
-    [Fact]
     public async Task EndpointLimitAppliesAcrossIndependentConnections()
     {
         await using var app = await CreateAppAsync();
@@ -133,6 +118,8 @@ public sealed class BrowserRumTests
         var (cookie, token) = await IssueTokenAsync(client);
         using var large = await PostAsync(client, new string(' ', 8193), cookie, token);
         Assert.Equal(HttpStatusCode.RequestEntityTooLarge, large.StatusCode);
+        using var chunked = await PostAsync(client, new string(' ', 8193), cookie, token, chunked: true);
+        Assert.Equal(HttpStatusCode.RequestEntityTooLarge, chunked.StatusCode);
         Assert.Empty(metrics.Records);
 
         var accepted = 0;
@@ -181,6 +168,7 @@ public sealed class BrowserRumTests
         });
         app.UseBrowserRumLimits();
         app.UseAuthentication();
+        app.UseBrowserRumValidation();
         app.UseAuthorization();
         app.UseAntiforgery();
         app.MapRazorComponents<App>().AddInteractiveWebAssemblyRenderMode().AddAdditionalAssemblies(typeof(JobIndex).Assembly);
@@ -208,7 +196,7 @@ public sealed class BrowserRumTests
     }
 
     private static async Task<HttpResponseMessage> PostAsync(HttpClient client, string body, string cookie, string token,
-        string origin = "http://localhost", string? clientIp = null)
+        string origin = "http://localhost", string? clientIp = null, bool chunked = false)
     {
         using var request = new HttpRequestMessage(HttpMethod.Post, "/rum/v1/metrics");
         request.Headers.Add("Origin", origin);
@@ -219,6 +207,10 @@ public sealed class BrowserRumTests
             request.Headers.Add("X-Test-Connection-IP", clientIp);
         }
         request.Content = new StringContent(body, Encoding.UTF8, "application/json");
+        if (chunked)
+        {
+            request.Headers.TransferEncodingChunked = true;
+        }
         return await client.SendAsync(request, TestContext.Current.CancellationToken);
     }
 

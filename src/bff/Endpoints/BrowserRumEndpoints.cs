@@ -1,22 +1,34 @@
-using System.Text.Json;
+using System.Text.Json.Serialization;
 using System.Threading.RateLimiting;
 using Microsoft.AspNetCore.Antiforgery;
 using Microsoft.AspNetCore.Diagnostics;
 using Microsoft.AspNetCore.Http.Features;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.Controllers;
 using ui.Bff.Telemetry;
-using ui.Client.Telemetry;
 
 namespace ui.Bff.Endpoints;
 
 public static class BrowserRumEndpoints
 {
     public const int MaxBodyBytes = 8192;
-    private const string JsonPath = "/rum/v1/metrics";
 
     public static void AddBrowserRum(this IServiceCollection services)
     {
         services.AddMetrics();
         services.AddSingleton<BrowserRumMetrics>();
+        services.AddControllers()
+            .AddApplicationPart(typeof(BrowserRumController).Assembly)
+            .ConfigureApiBehaviorOptions(options =>
+            {
+                options.InvalidModelStateResponseFactory = _ => new BadRequestResult();
+                options.SuppressMapClientErrors = true;
+            })
+            .AddJsonOptions(options =>
+            {
+                options.JsonSerializerOptions.NumberHandling = JsonNumberHandling.Strict;
+                options.JsonSerializerOptions.PropertyNameCaseInsensitive = false;
+            });
 
         services.AddRateLimiter(options =>
         {
@@ -58,7 +70,68 @@ public static class BrowserRumEndpoints
 
     public static void MapBrowserRum(this WebApplication app)
     {
-        app.MapPost(JsonPath, ReportJsonAsync).WithMetadata(new RumEndpoint()).AllowAnonymous();
+        app.MapControllers();
+    }
+
+    public static void UseBrowserRumValidation(this WebApplication app)
+    {
+        app.Use(async (context, next) =>
+        {
+            if (!IsRum(context))
+            {
+                await next(context);
+                return;
+            }
+
+            var request = context.Request;
+            if (!request.HasJsonContentType())
+            {
+                context.Response.StatusCode = StatusCodes.Status415UnsupportedMediaType;
+                return;
+            }
+            if (!IsSameOrigin(context))
+            {
+                context.Response.StatusCode = StatusCodes.Status403Forbidden;
+                return;
+            }
+            var token = request.Headers["X-CSRF-TOKEN"];
+            var antiforgery = context.RequestServices.GetRequiredService<IAntiforgery>();
+            if (token.Count != 1 || string.IsNullOrEmpty(token[0]) || !await antiforgery.IsRequestValidAsync(context))
+            {
+                context.Response.StatusCode = StatusCodes.Status400BadRequest;
+                return;
+            }
+
+            // Also enforce the limit for unknown lengths and hosts with no request-size feature.
+            var body = request.Body;
+            var buffer = new byte[MaxBodyBytes + 1];
+            int bytesRead;
+            try
+            {
+                bytesRead = await body.ReadAtLeastAsync(buffer, buffer.Length, false, context.RequestAborted);
+            }
+            catch (BadHttpRequestException error) when (error.StatusCode == StatusCodes.Status413PayloadTooLarge)
+            {
+                context.Response.StatusCode = StatusCodes.Status413PayloadTooLarge;
+                return;
+            }
+            if (bytesRead > MaxBodyBytes)
+            {
+                context.Response.StatusCode = StatusCodes.Status413PayloadTooLarge;
+                return;
+            }
+
+            using var bufferedBody = new MemoryStream(buffer, 0, bytesRead, writable: false);
+            request.Body = bufferedBody;
+            try
+            {
+                await next(context);
+            }
+            finally
+            {
+                request.Body = body;
+            }
+        });
     }
 
     private static bool IsSameOrigin(HttpContext context)
@@ -79,7 +152,8 @@ public static class BrowserRumEndpoints
         return true;
     }
 
-    private static bool IsRum(HttpContext context) => context.GetEndpoint()?.Metadata.GetMetadata<RumEndpoint>() is not null;
+    private static bool IsRum(HttpContext context) =>
+        context.GetEndpoint()?.Metadata.GetMetadata<ControllerActionDescriptor>()?.ControllerTypeInfo.AsType() == typeof(BrowserRumController);
 
     private static FixedWindowRateLimiterOptions Window(int limit) => new()
     {
@@ -87,45 +161,4 @@ public static class BrowserRumEndpoints
         Window = TimeSpan.FromMinutes(1),
         QueueLimit = 0,
     };
-
-    private static async Task<IResult> ReportJsonAsync(HttpContext context, IAntiforgery antiforgery, BrowserRumMetrics metrics)
-    {
-        if (!context.Request.HasJsonContentType())
-        {
-            return Results.StatusCode(StatusCodes.Status415UnsupportedMediaType);
-        }
-        if (!IsSameOrigin(context))
-        {
-            return Results.StatusCode(StatusCodes.Status403Forbidden);
-        }
-        if (context.Request.Headers["X-CSRF-TOKEN"].Count != 1 || string.IsNullOrEmpty(context.Request.Headers["X-CSRF-TOKEN"]) ||
-            !await antiforgery.IsRequestValidAsync(context))
-        {
-            return Results.BadRequest();
-        }
-
-        try
-        {
-            var buffer = new byte[MaxBodyBytes + 1];
-            var bytesRead = await context.Request.Body.ReadAtLeastAsync(buffer, buffer.Length, false, context.RequestAborted);
-            if (bytesRead > MaxBodyBytes)
-            {
-                return Results.StatusCode(StatusCodes.Status413PayloadTooLarge);
-            }
-            var report = JsonSerializer.Deserialize(buffer.AsSpan(0, bytesRead), BrowserRumJsonContext.Default.BrowserRumReport);
-            return report is not null && metrics.TryRecord(report, context.User.Identity?.IsAuthenticated == true)
-                ? Results.NoContent()
-                : Results.BadRequest();
-        }
-        catch (JsonException)
-        {
-            return Results.BadRequest();
-        }
-        catch (BadHttpRequestException error) when (error.StatusCode == StatusCodes.Status413PayloadTooLarge)
-        {
-            return Results.StatusCode(StatusCodes.Status413PayloadTooLarge);
-        }
-    }
-
-    private sealed class RumEndpoint;
 }

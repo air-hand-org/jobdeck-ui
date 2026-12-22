@@ -38,12 +38,15 @@ function run(path, resources = [], paints = [{ name: 'first-contentful-paint', s
         webVitals: Object.fromEntries(['LCP', 'INP', 'CLS'].map((name) => [
             `on${name}`, (callback) => { metrics[name] = callback; },
         ])),
-        fetch: (url, options) => {
-            sent.push({ url, data: JSON.parse(options.body), options });
+        reportBrowserMetrics: (data, token) => {
+            sent.push({ data: JSON.parse(JSON.stringify(data)), token });
             return Promise.resolve();
         },
     });
-    vm.runInContext(readFileSync(`${__dirname}/../src/bff/wwwroot/browser-rum.js`, 'utf8'), context);
+    const source = readFileSync(`${__dirname}/../src/bff/wwwroot/browser-rum.js`, 'utf8');
+    const contractImport = "import { reportBrowserMetrics } from '/_content/Jobdeck.Rum.Contracts/metrics.js';\n";
+    assert.ok(source.startsWith(contractImport));
+    vm.runInContext(source.slice(contractImport.length), context);
     context.jobdeckRum.attachBlazor();
     return { context, document, metrics, sent, fire, paint: entries => paintObserver?.({ getEntries: () => entries }) };
 }
@@ -72,27 +75,35 @@ for (const [path, page] of [['/?ignored=secret', 'home'], ['/account/login', 'lo
             page, ttfbMs: 30, fcpMs: 50, domContentLoadedMs: 80,
             assets: { durationMs: 40, transferBytes: 900, classifiableCount: 1, cachedCount: 0 },
         }, { page, lcpMs: 150, cls: 0 }]);
-        assert.ok(sent.every(({ url, options }) => url === '/rum/v1/metrics' && options.keepalive && options.headers['X-CSRF-TOKEN'] === 'token'));
+        assert.ok(sent.every(({ token }) => token === 'token'));
     });
 }
 
-test('startup captures only direct framework entries and only once', () => {
-    const { context, fire } = run('/jobs/private-id/edit', [
+test('startup sends only direct framework entries and only once', () => {
+    const { context, fire, sent } = run('/jobs/private-id/edit', [
         { name: 'https://example.test/_framework/a.wasm', startTime: 110, responseEnd: 240, transferSize: 200, decodedBodySize: 500 },
         { name: 'https://example.test/_framework/b.wasm', startTime: 90, responseEnd: 280, transferSize: 0, decodedBodySize: 700 },
         { name: 'https://example.test/_framework/c.wasm', startTime: 95, responseEnd: 220, transferSize: 0, decodedBodySize: 0 },
         { name: 'https://elsewhere.test/_framework/a.wasm', startTime: 1, responseEnd: 350, transferSize: 3500 },
     ]);
-    const sample = JSON.parse(context.jobdeckRum.captureStartup());
-    assert.equal(sample.page, 'jobs');
-    assert.equal(sample.durationMs, 400);
-    assert.deepEqual(sample.resources.map(({ transferSize }) => transferSize), [200, 0, 0]);
+    context.jobdeckRum.firstInteractiveRender();
+    context.jobdeckRum.firstInteractiveRender();
+    assert.deepEqual(sent, [{ token: 'token', data: {
+        page: 'jobs', wasm: { durationMs: 400, framework: {
+            durationMs: 190, transferBytes: 200, classifiableCount: 2, cachedCount: 1,
+        } },
+    } }]);
     fire('enhancedload');
-    assert.equal(context.jobdeckRum.captureStartup(), null);
+    context.jobdeckRum.firstInteractiveRender();
+    assert.equal(sent.length, 1);
+    const enhanced = run('/jobs');
+    enhanced.fire('enhancedload');
+    enhanced.context.jobdeckRum.firstInteractiveRender();
+    assert.equal(enhanced.sent.length, 0);
     const deferred = run('/');
     deferred.context.location.pathname = '/jobs';
     deferred.fire('enhancedload');
-    assert.equal(deferred.context.jobdeckRum.captureStartup(), null);
+    deferred.context.jobdeckRum.firstInteractiveRender();
     assert.equal(deferred.sent.length, 0);
 });
 
@@ -101,5 +112,6 @@ test('omits resource rollups when resource timing buffer filled', () => {
     fire('resourcetimingbufferfull');
     fire('load');
     assert.equal(sent[0].data.assets, undefined);
-    assert.equal(JSON.parse(context.jobdeckRum.captureStartup()).resources, null);
+    context.jobdeckRum.firstInteractiveRender();
+    assert.deepEqual(sent[1].data, { page: 'jobs', wasm: { durationMs: 400 } });
 });

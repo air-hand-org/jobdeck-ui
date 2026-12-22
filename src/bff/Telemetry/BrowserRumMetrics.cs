@@ -1,15 +1,15 @@
 using System.Diagnostics;
 using System.Diagnostics.Metrics;
-using ui.Client.Telemetry;
+using Jobdeck.Rum.V1.Models;
 
 namespace ui.Bff.Telemetry;
 
-internal sealed class BrowserRumMetrics
+public sealed class BrowserRumMetrics
 {
     public const string MeterName = "Jobdeck.BrowserRum";
-    private const double MaxDuration = 3_600_000;
-    private const ulong MaxBytes = 256 * 1024 * 1024;
-    private const uint MaxResources = 512;
+    private const decimal MaxDuration = 3_600_000;
+    private const long MaxBytes = 256 * 1024 * 1024;
+    private const int MaxResources = 512;
     private static readonly double[] TimeBuckets = [0, 50, 100, 200, 300, 500, 750, 1_000, 1_500, 2_000, 2_500, 4_000, 6_000, 10_000, 20_000, 60_000];
     private static readonly double[] ByteBuckets = [0, 1_024, 8_192, 32_768, 131_072, 524_288, 1_048_576, 2_097_152, 4_194_304, 8_388_608, 16_777_216, 33_554_432, 67_108_864, MaxBytes];
     private static readonly double[] ClsBuckets = [0, 0.025, 0.05, 0.075, 0.1, 0.15, 0.2, 0.25, 0.5, 1, 2, 5];
@@ -47,7 +47,7 @@ internal sealed class BrowserRumMetrics
         frameworkCacheHitRatio = histogram("wasm.assets.cache_hit_ratio", "1", RatioBuckets);
     }
 
-    public bool TryRecord(BrowserRumReport report, bool isAuthenticated)
+    public bool TryRecord(BrowserMetrics report, bool isAuthenticated)
     {
         if (report.Page is not ("home" or "login" or "jobs"))
         {
@@ -71,10 +71,10 @@ internal sealed class BrowserRumMetrics
                 return false;
             }
 
-            startup.Record(wasm.DurationMs, dimensions);
+            startup.Record((double)wasm.DurationMs, dimensions);
             if (wasm.Framework is { } framework)
             {
-                frameworkDuration.Record(framework.DurationMs, dimensions);
+                frameworkDuration.Record((double)framework.DurationMs, dimensions);
                 frameworkTransferSize.Record(framework.TransferBytes, dimensions);
                 if (framework.ClassifiableCount > 0)
                 {
@@ -100,21 +100,20 @@ internal sealed class BrowserRumMetrics
         RecordIfPresent(cls, report.Cls, dimensions);
         if (report.Assets is { } assets)
         {
-            assetDuration.Record(assets.DurationMs, dimensions);
+            assetDuration.Record((double)assets.DurationMs, dimensions);
             assetTransferSize.Record(assets.TransferBytes, dimensions);
         }
         return true;
     }
 
-    private static bool Valid(double? value, double max = MaxDuration) => value is not { } sample ||
-        (double.IsFinite(sample) && sample >= 0 && sample <= max);
+    private static bool Valid(decimal? value, decimal max = MaxDuration) => value is null || (value >= 0 && value <= max);
 
-    private static bool ValidAssets(BrowserAssetTiming? assets) => assets is null ||
-        (Valid(assets.DurationMs) && assets.TransferBytes <= MaxBytes && assets.ClassifiableCount <= MaxResources &&
-         assets.CachedCount <= assets.ClassifiableCount &&
+    private static bool ValidAssets(AssetTiming? assets) => assets is null ||
+        (Valid(assets.DurationMs) && assets.TransferBytes is >= 0 and <= MaxBytes && assets.ClassifiableCount is >= 0 and <= MaxResources &&
+         assets.CachedCount >= 0 && assets.CachedCount <= assets.ClassifiableCount &&
          (assets.ClassifiableCount > assets.CachedCount) == (assets.TransferBytes > 0));
 
-    private static string CacheCategory(BrowserAssetTiming? assets) => assets switch
+    private static string CacheCategory(AssetTiming? assets) => assets switch
     {
         null or { ClassifiableCount: 0 } => "unknown",
         { CachedCount: 0 } => "cold",
@@ -122,11 +121,11 @@ internal sealed class BrowserRumMetrics
         _ => "mixed",
     };
 
-    private static void RecordIfPresent(Histogram<double> histogram, double? observation, in TagList dimensions)
+    private static void RecordIfPresent(Histogram<double> histogram, decimal? observation, in TagList dimensions)
     {
         if (observation is { } value)
         {
-            histogram.Record(value, dimensions);
+            histogram.Record((double)value, dimensions);
         }
     }
 }
