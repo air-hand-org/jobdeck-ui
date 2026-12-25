@@ -8,9 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <base href="/" />
-    @if (HttpContext is { } context && !context.Response.HasStarted && HttpMethods.IsGet(context.Request.Method) &&
-        (context.Request.Path == "/" || context.Request.Path == "/account/login" || context.Request.Path == "/account/login/" ||
-         context.Request.Path.StartsWithSegments("/jobs")))
+    @if (HttpContext is { } context && !context.Response.HasStarted && HttpMethods.IsGet(context.Request.Method))
     {
         <meta name="jobdeck-rum-csrf" content="@Antiforgery.GetAndStoreTokens(context).RequestToken" />
     }

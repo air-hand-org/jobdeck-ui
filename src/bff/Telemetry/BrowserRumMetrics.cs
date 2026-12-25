@@ -49,7 +49,7 @@ public sealed class BrowserRumMetrics
 
     public bool TryRecord(BrowserMetrics report, bool isAuthenticated)
     {
-        if (report.Page is not ("home" or "login" or "jobs"))
+        if (report.Page is not ("home" or "login" or "jobs" or "other"))
         {
             return false;
         }
@@ -64,7 +64,7 @@ public sealed class BrowserRumMetrics
             report.LcpMs is not null || report.InpMs is not null || report.Cls is not null || report.Assets is not null;
         if (report.Wasm is { } wasm)
         {
-            if (hasDocument || report.Page != "jobs" ||
+            if (hasDocument ||
                 !Valid(wasm.DurationMs) || wasm.DurationMs == 0 ||
                 !ValidAssets(wasm.Framework) || (wasm.Framework?.DurationMs ?? 0) > wasm.DurationMs)
             {

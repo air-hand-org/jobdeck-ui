@@ -59,7 +59,10 @@ test('sends late first contentful paint once when it was unavailable at load', (
     assert.deepEqual(sent.map(({ data }) => data.fcpMs), [undefined, 175]);
 });
 
-for (const [path, page] of [['/?ignored=secret', 'home'], ['/account/login', 'login']]) {
+for (const [path, page] of [
+    ['/?ignored=secret', 'home'], ['/account/login', 'login'], ['/jobs/private-id/edit', 'jobs'],
+    ['/account/private-id?ignored=secret#fragment', 'other'], ['/jobs-backup', 'other'],
+]) {
     test(`reports ${page} document on load and final vitals on hide, without WASM`, () => {
         const { sent, metrics, fire, document } = run(path, [{
             name: 'https://example.test/app.css?ignored=secret', initiatorType: 'link',
@@ -105,6 +108,13 @@ test('startup sends only direct framework entries and only once', () => {
     deferred.fire('enhancedload');
     deferred.context.jobdeckRum.firstInteractiveRender();
     assert.equal(deferred.sent.length, 0);
+});
+
+test('the first interactive render reports startup on other pages too', () => {
+    const { context, sent } = run('/settings/private-id?ignored=secret');
+    context.jobdeckRum.firstInteractiveRender();
+    context.jobdeckRum.firstInteractiveRender();
+    assert.deepEqual(sent, [{ token: 'token', data: { page: 'other', wasm: { durationMs: 400 } } }]);
 });
 
 test('omits resource rollups when resource timing buffer filled', () => {

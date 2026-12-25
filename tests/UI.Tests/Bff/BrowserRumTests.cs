@@ -26,6 +26,7 @@ public sealed class BrowserRumTests
     [Theory]
     [InlineData("/", "home")]
     [InlineData("/account/login", "login")]
+    [InlineData("/Error", "other")]
     public async Task AnonymousDocumentRecordsOnlyPresentMetrics(string path, string page)
     {
         await using var app = await CreateAppAsync();
@@ -49,6 +50,7 @@ public sealed class BrowserRumTests
     [InlineData("{\"page\":\"home\",\"ttfbMs\":24}", "invalid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":24}", "valid", "https://cross-origin.test", HttpStatusCode.Forbidden)]
     [InlineData("{\"page\":\"/jobs/private\",\"ttfbMs\":24}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
+    [InlineData("{\"page\":\"settings\",\"wasm\":{\"durationMs\":30}}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":\"NaN\"}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":\"24\"}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
     [InlineData("{\"page\":\"home\",\"ttfbMs\":-1}", "valid", "http://localhost", HttpStatusCode.BadRequest)]
@@ -69,8 +71,10 @@ public sealed class BrowserRumTests
         Assert.Empty(metrics.Records);
     }
 
-    [Fact]
-    public async Task AuthenticatedStartupRecordsServerDerivedCacheRatioAndCategory()
+    [Theory]
+    [InlineData("jobs")]
+    [InlineData("other")]
+    public async Task AuthenticatedStartupRecordsServerDerivedCacheRatioAndCategory(string page)
     {
         await using var app = await CreateAppAsync();
         using var metrics = new MeterCapture();
@@ -79,16 +83,20 @@ public sealed class BrowserRumTests
         signIn.EnsureSuccessStatusCode();
         var authCookie = Cookie(signIn);
         var (cookie, token) = await IssueTokenAsync(client, authCookie);
-        using var response = await PostAsync(client, """
-            {"page":"jobs","wasm":{"durationMs":300,"framework":{
-                "durationMs":175,"transferBytes":2400,"classifiableCount":4,"cachedCount":1
-            }}}
+        using var response = await PostAsync(client, $$"""
+            {
+                "page":"{{page}}",
+                "wasm":{
+                    "durationMs":300,
+                    "framework":{"durationMs":175,"transferBytes":2400,"classifiableCount":4,"cachedCount":1}
+                }
+            }
             """, $"{authCookie}; {cookie}", token);
 
         Assert.Equal(HttpStatusCode.NoContent, response.StatusCode);
         Assert.Equal(4, metrics.Records.Count);
-        Assert.Contains(("jobdeck.browser.wasm.startup", 300, "jobs", "authenticated", "mixed"), metrics.Records);
-        Assert.Contains(("jobdeck.browser.wasm.assets.cache_hit_ratio", 0.25, "jobs", "authenticated", "mixed"), metrics.Records);
+        Assert.Contains(("jobdeck.browser.wasm.startup", 300, page, "authenticated", "mixed"), metrics.Records);
+        Assert.Contains(("jobdeck.browser.wasm.assets.cache_hit_ratio", 0.25, page, "authenticated", "mixed"), metrics.Records);
     }
 
     [Fact]

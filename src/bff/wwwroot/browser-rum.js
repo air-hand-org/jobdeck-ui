@@ -4,9 +4,9 @@ import { reportBrowserMetrics } from '/_content/Jobdeck.Rum.Contracts/metrics.js
     const initialPath = location.pathname;
     const path = initialPath.toLowerCase().replace(/\/$/, '');
     const page = path === '' ? 'home' : path === '/account/login' ? 'login' :
-        /^\/jobs(?:\/[^/]+(?:\/(?:edit|delete|executions))?)?$/.test(path) ? 'jobs' : null;
+        /^\/jobs(?:\/[^/]+(?:\/(?:edit|delete|executions))?)?$/.test(path) ? 'jobs' : 'other';
     const token = document.querySelector('meta[name="jobdeck-rum-csrf"]')?.content;
-    if (!page || !token || !globalThis.performance) {
+    if (!token || !globalThis.performance) {
         return;
     }
 
@@ -130,7 +130,7 @@ import { reportBrowserMetrics } from '/_content/Jobdeck.Rum.Contracts/metrics.js
             globalThis.Blazor?.addEventListener('enhancedload', () => { enhanced = true; });
         },
         firstInteractiveRender() {
-            if (page !== 'jobs' || startupCaptured || !initialDocument()) {
+            if (startupCaptured || !initialDocument()) {
                 return;
             }
             startupCaptured = true;
