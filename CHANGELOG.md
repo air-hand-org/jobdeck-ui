@@ -1,5 +1,21 @@
 # Changelog
 
+## [1.10.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.9.1...v1.10.0) (2026-12-27)
+
+
+### Features
+
+* collect browser real-user metrics ([#186](https://github.com/air-hand-org/jobdeck-ui/issues/186)) ([50d310a](https://github.com/air-hand-org/jobdeck-ui/commit/50d310a5641685a7ff9f01b7b8e452c36b0166c4))
+
+
+### Bug Fixes
+
+* **deps:** update dependency jobdeck.auth.contracts to 1.6.4 ([#164](https://github.com/air-hand-org/jobdeck-ui/issues/164)) ([c890540](https://github.com/air-hand-org/jobdeck-ui/commit/c890540a28d82107ae4dfa8f40c2fa55e4c8cb3e))
+* **deps:** update dependency jobdeck.job.contracts to 1.3.4 ([#174](https://github.com/air-hand-org/jobdeck-ui/issues/174)) ([9f9f47c](https://github.com/air-hand-org/jobdeck-ui/commit/9f9f47c58199c59f937bd2bda4c0362a04227f17))
+* **deps:** update dependency opentelemetry.instrumentation.aspnetcore to 1.22.0 ([#185](https://github.com/air-hand-org/jobdeck-ui/issues/185)) ([b0927a7](https://github.com/air-hand-org/jobdeck-ui/commit/b0927a7cb2c36c944d864eb8f8b3512873212ec4))
+* **deps:** update opentelemetry-dotnet monorepo to 1.22.0 ([#178](https://github.com/air-hand-org/jobdeck-ui/issues/178)) ([8f44c8d](https://github.com/air-hand-org/jobdeck-ui/commit/8f44c8da5e9bd893f12fb150d6f0d81ca7ce6a2b))
+* **deps:** update quartznet monorepo to 4.10.1 ([#193](https://github.com/air-hand-org/jobdeck-ui/issues/193)) ([46b6174](https://github.com/air-hand-org/jobdeck-ui/commit/46b6174a4e44f791d3bc9db32e2de5ef89e50bee))
+
 ## [1.9.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.9.0...v1.9.1) (2026-12-15)
 
 
