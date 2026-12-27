@@ -10,8 +10,8 @@ namespace ui.Bff.Endpoints;
 public sealed class BrowserRumController(BrowserRumMetrics metrics) : DefaultApiController
 {
     public override Task<IActionResult> ReportBrowserMetrics(
-        [FromHeader(Name = "X-CSRF-TOKEN")] string X_CSRF_TOKEN,
-        [FromBody] BrowserMetrics browserMetrics)
+        string X_CSRF_TOKEN,
+        BrowserMetrics browserMetrics)
     {
         IActionResult result = metrics.TryRecord(browserMetrics, User.Identity?.IsAuthenticated == true)
             ? NoContent()
