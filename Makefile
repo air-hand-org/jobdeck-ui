@@ -22,6 +22,7 @@ check-clean:
 
 .PHONY: test
 test:
+	node --test tests/browser-rum.test.cjs
 	bash scripts/with-test-postgres.sh $(MAKE) cs-test
 
 .PHONY: schema-docs
