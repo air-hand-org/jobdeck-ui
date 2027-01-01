@@ -2,7 +2,7 @@
 node = "26.15.1"
 "npm:@liam-hq/cli" = { version = "0.7.24", trust_policy_excludes = ["@swc/core@1.12.11"] }
 
-watchexec = "2.10.0"
+watchexec = "4.0.1"
 
 "dotnet:dotnet-ef" = "11.0.0"
 
