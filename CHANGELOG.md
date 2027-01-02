@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.10.1](https://github.com/air-hand-org/jobdeck-ui/compare/v1.10.0...v1.10.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update quartznet monorepo to 4.10.2 ([#199](https://github.com/air-hand-org/jobdeck-ui/issues/199)) ([5423b22](https://github.com/air-hand-org/jobdeck-ui/commit/5423b22858b0161e23810d79039b98c0b92df731))
+* **deps:** update quartznet monorepo to 4.11.0 ([#202](https://github.com/air-hand-org/jobdeck-ui/issues/202)) ([4a0dfe7](https://github.com/air-hand-org/jobdeck-ui/commit/4a0dfe7a05523b0d88781f514d8ca51a351d2f26))
+
 ## [1.10.0](https://github.com/air-hand-org/jobdeck-ui/compare/v1.9.1...v1.10.0) (2026-12-27)
 
 
